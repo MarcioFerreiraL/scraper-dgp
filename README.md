@@ -1,4 +1,4 @@
-# dgp-grupos
+# scraper-dgp
 
 Extrai do [Diretório dos Grupos de Pesquisa do CNPq](http://dgp.cnpq.br) todos os grupos de uma instituição (por padrão, a Universidade de Pernambuco) com a página completa de cada um (o "espelho"): identificação, linhas de pesquisa, membros, instituições parceiras, indicadores e redes.
 
@@ -38,9 +38,9 @@ O `novidades.json` lista os grupos novos, os removidos e, para os alterados, qua
 ### Com Docker
 
 ```bash
-docker build -t dgp-grupos .
-docker run --rm -v "$PWD/saida:/app/saida" dgp-grupos               # --atualizar
-docker run --rm -v "$PWD/saida:/app/saida" dgp-grupos --limite 3    # outras opções
+docker build -t scraper-dgp .
+docker run --rm -v "$PWD/saida:/app/saida" scraper-dgp               # --atualizar
+docker run --rm -v "$PWD/saida:/app/saida" scraper-dgp --limite 3    # outras opções
 ```
 
 Sugestão de uso: o Sistema de Gestão de Pesquisa agenda a execução (uma vez por mês é suficiente: os grupos mudam pouco), lê a última linha e, se houver novidades, importa o `novidades.json`.

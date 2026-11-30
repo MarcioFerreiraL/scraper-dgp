@@ -55,7 +55,7 @@ Os arquivos ficam em `saida/`, fora do repositório (está no `.gitignore`), por
 ## Como rodar de novo
 
 ```bash
-cd dgp-grupos
+cd scraper-dgp
 rm saida/lista_grupos.json            # só se quiser refazer a busca
 ~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py
 ```
