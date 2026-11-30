@@ -204,7 +204,7 @@ footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padd
 <section>
   <div class="eyebrow">Arquivo por arquivo</div>
   <h2>O que é cada arquivo e como funciona</h2>
-  <p>Tudo fica em <code>dgp-grupos/saida/</code>, em três camadas: arquivos de trabalho do script, planilhas finais e uma cópia completa.</p>
+  <p>Tudo fica em <code>scraper-dgp/saida/</code>, em três camadas: arquivos de trabalho do script, planilhas finais e uma cópia completa.</p>
 
   <h3>Arquivos de trabalho (para não refazer o que já foi feito)</h3>
   <div class="files">
@@ -295,7 +295,7 @@ footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padd
 
 <section>
   <div class="eyebrow">Para rodar</div>
-  <pre>cd dgp-grupos
+  <pre>cd scraper-dgp
 ~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py            # coleta completa
 ~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py --limite 3 # teste rápido
 ~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py --ver      # mostra o navegador</pre>
