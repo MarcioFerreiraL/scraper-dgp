@@ -1,0 +1,305 @@
+<title>Grupos de Pesquisa UPE</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: coluna de leitura única; o fluxo do script como trilho vertical de etapas; o modelo de dados como diagrama de tabelas ligadas por grupo_id */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --fg:#17212b; --muted:#5a6673; --line:#d9dee5;
+  --accent:#0b5cad; --accent-soft:#e3eefa; --code-bg:#eef1f5; --warn:#9a5b00; --warn-soft:#fbf1e1;
+  --f-display:"Fraunces",Georgia,serif; --f-body:"IBM Plex Sans",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f151c; --surface:#16202a; --fg:#e6ebf0; --muted:#9aa7b4; --line:#2a3644;
+  --accent:#6aaef0; --accent-soft:#16304a; --code-bg:#1c2733; --warn:#f0b35a; --warn-soft:#3a2a12; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f151c; --surface:#16202a; --fg:#e6ebf0; --muted:#9aa7b4; --line:#2a3644;
+  --accent:#6aaef0; --accent-soft:#16304a; --code-bg:#1c2733; --warn:#f0b35a; --warn-soft:#3a2a12; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body)}
+.wrap{max-width:860px;margin:0 auto;padding-block:48px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:56px}
+h1,h2{font-family:var(--f-display);font-weight:600;text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,5vw,2.8rem)} h2{font-size:1.6rem}
+h3{font-size:1.05rem;margin:0}
+p{margin:0;max-width:65ch} .muted{color:var(--muted)}
+.eyebrow{font:500 .75rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+section{display:grid;gap:18px;min-width:0}
+code{font:.88em var(--f-mono);background:var(--code-bg);padding:1px 5px;border-radius:4px}
+pre{font:.85rem/1.5 var(--f-mono);background:var(--code-bg);padding:14px 16px;border-radius:8px;overflow-x:auto;margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font:600 1.6rem var(--f-mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* trilho de etapas */
+.steps{display:grid;gap:0;border-left:2px solid var(--line);margin-left:14px}
+.step{position:relative;padding:0 0 28px 30px;display:grid;gap:8px;min-width:0}
+.step:last-child{padding-bottom:0}
+.step::before{content:attr(data-n);position:absolute;left:-15px;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--surface);font:600 .85rem/28px var(--f-mono);text-align:center}
+.step .out{font:.8rem var(--f-mono);color:var(--accent)}
+.note{background:var(--warn-soft);color:var(--fg);border-left:3px solid var(--warn);padding:12px 14px;border-radius:0 8px 8px 0;font-size:.95rem}
+.note b{color:var(--warn)}
+/* diagrama */
+.diagram{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.diagram svg{display:block;min-width:640px;width:100%;height:auto}
+.diagram text{fill:var(--fg);font-family:var(--f-mono);font-size:12px}
+.diagram .h{font-weight:600;font-size:13px}
+.diagram .c{fill:var(--muted);font-size:11px}
+.diagram .box{fill:var(--surface);stroke:var(--line)}
+.diagram .hd{fill:var(--accent-soft);stroke:var(--line)}
+.diagram .main .hd{fill:var(--accent)} .diagram .main .h{fill:var(--surface)}
+.diagram .ln{stroke:var(--accent);stroke-width:1.4;fill:none}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tbl{overflow-x:auto}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 .75rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;text-align:right}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(0,13rem) 1fr 2.5rem;gap:10px;align-items:center;font-size:.9rem}
+.bar i{display:block;height:12px;border-radius:3px;background:var(--accent)}
+.bar em{font:normal .85rem var(--f-mono);text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:520px){.bar{grid-template-columns:minmax(0,8rem) 1fr 2.2rem}}
+.files{display:grid;gap:10px}
+.file{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 16px;display:grid;gap:6px;min-width:0}
+.fh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.fh code{font-weight:500;color:var(--accent);background:none;padding:0}
+.fh span{font:.78rem var(--f-mono);color:var(--muted)}
+.file p{font-size:.95rem}
+.warn{color:var(--warn);font-weight:500}
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+</style>
+
+<div class="wrap">
+
+<header style="display:grid;gap:14px">
+  <div class="eyebrow">Observatório UPE · PROPEGI · Sprint 7</div>
+  <h1>Grupos de pesquisa da UPE no Diretório do CNPq</h1>
+  <p class="muted">Como o script <code>extrair_grupos_dgp.py</code> coleta os dados do Diretório dos Grupos de Pesquisa (dgp.cnpq.br), como eles ficam organizados e o que dá para fazer com eles. Coleta de 23/11/2026.</p>
+</header>
+
+<section>
+  <div class="stats">
+    <div class="stat"><b>262</b><span>grupos certificados ou em preenchimento</span></div>
+    <div class="stat"><b>1.252</b><span>linhas de pesquisa</span></div>
+    <div class="stat"><b>17.793</b><span>vínculos de pessoas</span></div>
+    <div class="stat"><b>299</b><span>instituições parceiras</span></div>
+    <div class="stat"><b>~25 min</b><span>para coletar tudo</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">O problema</div>
+  <h2>Por que precisou de um script</h2>
+  <p>O CNPq não tem API pública do Diretório. O botão "Exportar" do site só traz nome, líderes e área de cada grupo. Linhas de pesquisa, membros, parceiros e indicadores só aparecem na página de cada grupo, uma por uma.</p>
+  <p>O site também é feito com JSF/PrimeFaces: a busca depende de sessão e cliques em menus, e o link de cada grupo é um formulário (POST) que abre uma aba nova. Uma biblioteca que só baixa HTML não consegue usar a busca. Por isso o script usa o <b>Playwright</b>, que controla um navegador Chromium de verdade.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Como funciona</div>
+  <h2>As três etapas</h2>
+  <div class="steps">
+    <div class="step" data-n="1">
+      <h3>Buscar os grupos e descobrir o endereço de cada um</h3>
+      <p>O navegador abre a busca, escolhe "Consultar por: Grupo", abre os filtros e seleciona Região Nordeste, UF Pernambuco e Instituição UPE. Coloca 100 resultados por página.</p>
+      <p>Para cada grupo da lista, clica no link, espera a aba nova, lê nela o endereço permanente <code>dgp.cnpq.br/dgp/espelhogrupo/&lt;16 dígitos&gt;</code> e fecha a aba. Depois avança no paginador.</p>
+      <div class="out">→ saida/lista_grupos.json (id, nome e endereço de cada grupo)</div>
+    </div>
+    <div class="step" data-n="2">
+      <h3>Ler a página de cada grupo</h3>
+      <p>Para cada endereço, baixa o HTML com <code>urllib</code>, sem cookies, carrega esse HTML numa aba do Playwright (com a rede bloqueada) e roda um JavaScript que percorre os blocos da página.</p>
+      <p>Cada bloco (<code>fieldset</code>) vira uma seção com três partes: campos de rótulo e valor, tabelas (cabeçalho e linhas) e texto solto.</p>
+      <div class="out">→ saida/cache/&lt;id&gt;.json (um arquivo por grupo)</div>
+    </div>
+    <div class="step" data-n="3">
+      <h3>Montar as planilhas</h3>
+      <p>Lê os 262 arquivos do cache e separa cada seção na sua planilha. Não acessa o site: dá para refazer as planilhas em segundos.</p>
+      <div class="out">→ 7 arquivos CSV (separador ";", UTF-8) e grupos.json</div>
+    </div>
+  </div>
+
+  <div class="note"><b>A armadilha da sessão.</b> Na mesma sessão do navegador, o endereço permanente de um grupo devolve o último grupo visitado, e não o grupo do endereço. Baixar cada página sem cookies faz cada pedido chegar como um visitante novo, que sempre recebe a página certa.</div>
+  <div class="note"><b>Retomar de onde parou.</b> A lista e cada grupo ficam salvos em arquivo. Se o script cair no meio, ele pula o que já tem. Para refazer a busca do zero, basta apagar <code>lista_grupos.json</code>.</div>
+</section>
+
+<section>
+  <div class="eyebrow">Exemplo</div>
+  <h2>O que o script tira de uma página</h2>
+  <p>A página de um grupo é dividida em blocos com título. O script não tem nenhum campo fixo: lê o rótulo e o valor do jeito que estão na tela. Se o CNPq acrescentar um campo, ele já aparece no resultado.</p>
+<pre>{
+  "titulo": "Nome do grupo",
+  "secoes": [
+    { "secao": "Identificação",
+      "campos": { "Situação do grupo": "Certificado",
+                  "Ano de formação": "2010",
+                  "Área predominante": "Ciências da Saúde; Medicina" },
+      "tabelas": [], "texto": "" },
+    { "secao": "Linhas de pesquisa",
+      "campos": {},
+      "tabelas": [ { "cabecalho": ["Nome da linha", "Estudantes", "Pesquisadores"],
+                     "linhas": [ { "valores": ["...", "4", "3"] } ] } ],
+      "texto": "" }
+  ]
+}</pre>
+  <p class="muted">Valores ilustrativos.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Modelo de dados</div>
+  <h2>Como as planilhas se relacionam</h2>
+  <p>Todas as planilhas apontam para o grupo pela coluna <code>grupo_id</code>, que é o número de 16 dígitos do endereço permanente. Um grupo tem várias linhas, vários membros e vários parceiros.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 760 420" role="img" aria-label="Diagrama: grupos no centro, ligado por grupo_id a linhas de pesquisa, membros, indicadores de RH, instituições parceiras, INCTs e redes">
+      <g class="main">
+        <rect class="box" x="280" y="150" width="200" height="120" rx="6"/>
+        <rect class="hd" x="280" y="150" width="200" height="28" rx="6"/>
+        <text class="h" x="292" y="169">grupos · 262</text>
+        <text x="292" y="198">id</text>
+        <text class="c" x="292" y="216">nome, situação, ano</text>
+        <text class="c" x="292" y="232">área, unidade, líderes</text>
+        <text class="c" x="292" y="248">endereço, contato, site</text>
+      </g>
+      <g>
+        <rect class="box" x="20" y="20" width="210" height="80" rx="6"/><rect class="hd" x="20" y="20" width="210" height="26" rx="6"/>
+        <text class="h" x="32" y="38">linhas_de_pesquisa · 1.252</text><text x="32" y="66">grupo_id</text><text class="c" x="32" y="84">linha, estudantes, pesquisadores</text>
+      </g>
+      <g>
+        <rect class="box" x="20" y="170" width="210" height="80" rx="6"/><rect class="hd" x="20" y="170" width="210" height="26" rx="6"/>
+        <text class="h" x="32" y="188">membros · 17.793</text><text x="32" y="216">grupo_id</text><text class="c" x="32" y="234">tipo, situação, formação, datas</text>
+      </g>
+      <g>
+        <rect class="box" x="20" y="320" width="210" height="80" rx="6"/><rect class="hd" x="20" y="320" width="210" height="26" rx="6"/>
+        <text class="h" x="32" y="338">indicadores_rh · 1.207</text><text x="32" y="366">grupo_id</text><text class="c" x="32" y="384">formação × tipo de membro</text>
+      </g>
+      <g>
+        <rect class="box" x="530" y="20" width="210" height="80" rx="6"/><rect class="hd" x="530" y="20" width="210" height="26" rx="6"/>
+        <text class="h" x="542" y="38">instituicoes_parceiras · 299</text><text x="542" y="66">grupo_id</text><text class="c" x="542" y="84">instituição, sigla, UF</text>
+      </g>
+      <g>
+        <rect class="box" x="530" y="170" width="210" height="80" rx="6"/><rect class="hd" x="530" y="170" width="210" height="26" rx="6"/>
+        <text class="h" x="542" y="188">incts_parceiras · 4</text><text x="542" y="216">grupo_id</text><text class="c" x="542" y="234">INCT</text>
+      </g>
+      <g>
+        <rect class="box" x="530" y="320" width="210" height="80" rx="6"/><rect class="hd" x="530" y="320" width="210" height="26" rx="6"/>
+        <text class="h" x="542" y="338">redes_e_sites · 42</text><text x="542" y="366">grupo_id</text><text class="c" x="542" y="384">rede de pesquisa, site</text>
+      </g>
+      <path class="ln" d="M230 60 H255 V180 H280"/>
+      <path class="ln" d="M230 210 H280"/>
+      <path class="ln" d="M230 360 H255 V240 H280"/>
+      <path class="ln" d="M530 60 H505 V180 H480"/>
+      <path class="ln" d="M530 210 H480"/>
+      <path class="ln" d="M530 360 H505 V240 H480"/>
+    </svg>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Arquivo</th><th>Uma linha é</th><th style="text-align:right">Linhas</th></tr></thead>
+    <tbody>
+      <tr><td><code>grupos.csv</code></td><td>um grupo, com os campos de identificação, endereço e repercussões</td><td class="n">262</td></tr>
+      <tr><td><code>linhas_de_pesquisa.csv</code></td><td>uma linha de pesquisa de um grupo</td><td class="n">1.252</td></tr>
+      <tr><td><code>membros.csv</code></td><td>uma pessoa num grupo (a mesma pessoa pode estar em vários)</td><td class="n">17.793</td></tr>
+      <tr><td><code>indicadores_rh.csv</code></td><td>uma formação acadêmica de um grupo, com a contagem por tipo de membro</td><td class="n">1.207</td></tr>
+      <tr><td><code>instituicoes_parceiras.csv</code></td><td>uma instituição parceira de um grupo</td><td class="n">299</td></tr>
+      <tr><td><code>incts_parceiras.csv</code></td><td>um INCT parceiro de um grupo</td><td class="n">4</td></tr>
+      <tr><td><code>redes_e_sites.csv</code></td><td>uma rede de pesquisa ou site de um grupo</td><td class="n">42</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <div class="eyebrow">Arquivo por arquivo</div>
+  <h2>O que é cada arquivo e como funciona</h2>
+  <p>Tudo fica em <code>dgp-grupos/saida/</code>, em três camadas: arquivos de trabalho do script, planilhas finais e uma cópia completa.</p>
+
+  <h3>Arquivos de trabalho (para não refazer o que já foi feito)</h3>
+  <div class="files">
+    <div class="file"><div class="fh"><code>lista_grupos.json</code><span>48 KB</span></div>
+      <p>Saída da etapa 1: id, nome e endereço de cada grupo. Se existe, o script pula a busca no site. Para buscar de novo, apague-o.</p></div>
+    <div class="file"><div class="fh"><code>cache/&lt;id&gt;.json</code><span>262 arquivos · 4,5 MB</span></div>
+      <p>Saída da etapa 2: a página de cada grupo "crua", dividida em seções (campos, tabelas e texto). Se o arquivo do grupo existe, a página não é baixada de novo.</p></div>
+  </div>
+
+  <h3>Planilhas finais</h3>
+  <p class="muted">Separador <code>;</code> e UTF-8: abrem direto no LibreOffice ou no Excel. Todas, menos a primeira, começam com <code>grupo_id</code> e <code>grupo</code>, que ligam a linha ao grupo.</p>
+  <div class="files">
+    <div class="file"><div class="fh"><code>grupos.csv</code><span>262 · um por grupo</span></div>
+      <p>A tabela principal, montada com os campos de rótulo e valor da página: situação, ano de formação, datas de situação e último envio, líderes, área predominante, instituição, unidade, endereço com latitude e longitude, telefone, contato, site e o texto de repercussões. As colunas não são fixas no código: cada rótulo encontrado vira uma coluna.</p></div>
+    <div class="file"><div class="fh"><code>linhas_de_pesquisa.csv</code><span>1.252 · uma por linha</span></div>
+      <p>Nome da linha de pesquisa e quantos estudantes e pesquisadores trabalham nela. Média de quase 5 linhas por grupo.</p></div>
+    <div class="file"><div class="fh"><code>membros.csv</code><span>17.793 · um por vínculo</span></div>
+      <p>Sai das tabelas de Recursos humanos. <code>tipo</code>: Estudante (12.997), Pesquisador (4.456), Técnico (275) ou Colaborador estrangeiro (65), tirado do cabeçalho da tabela. <code>situacao</code>: Atual (7.909), com formação (ou país) e data de inclusão, ou Egresso (9.884), com o período em que participou. O egresso é reconhecido porque a tabela dele tem a coluna "Período".</p>
+      <p class="warn">É um vínculo, não uma pessoa: quem está em 3 grupos aparece 3 vezes. Tem nomes: dado pessoal.</p></div>
+    <div class="file"><div class="fh"><code>indicadores_rh.csv</code><span>1.207 · grupo × formação</span></div>
+      <p>A tabela-resumo que o próprio CNPq calcula. Cada linha diz, para um nível de formação (Doutorado, Mestrado, Graduação…), quantos pesquisadores, estudantes, técnicos e estrangeiros o grupo tem, e o total. Exemplo: "grupo X, Doutorado: 8 pesquisadores, 2 estudantes, total 10". Já vem somado e sem nomes: bom para painéis.</p></div>
+    <div class="file"><div class="fh"><code>instituicoes_parceiras.csv</code><span>299 · uma por parceria</span></div>
+      <p>Nome, sigla e UF da instituição parceira. Mostra com quem a UPE colabora.</p></div>
+    <div class="file"><div class="fh"><code>incts_parceiras.csv</code><span>4</span></div>
+      <p>INCTs (Institutos Nacionais de Ciência e Tecnologia, redes nacionais de pesquisa financiadas pelo MCTI, CNPq, CAPES e fundações estaduais) de que o grupo participa. Só 4 registros em toda a UPE.</p></div>
+    <div class="file"><div class="fh"><code>redes_e_sites.csv</code><span>42</span></div>
+      <p>Redes de pesquisa e sites declarados na seção de repercussões. Poucos grupos preenchem.</p></div>
+  </div>
+
+  <h3>Cópia completa</h3>
+  <div class="files">
+    <div class="file"><div class="fh"><code>grupos.json</code><span>4,2 MB</span></div>
+      <p>Os 262 arquivos do cache juntos num só, inclusive o que não virou planilha. Serve para outro recorte no futuro ou para importar num sistema: a API em NestJS lê JSON direto.</p></div>
+  </div>
+
+  <h3>Como cruzar os dados</h3>
+  <ul style="margin:0;padding-left:1.2em;display:grid;gap:6px;max-width:65ch">
+    <li><b>Linhas de pesquisa da Saúde:</b> filtre <code>grupos.csv</code> pela área predominante e junte com <code>linhas_de_pesquisa.csv</code> pelo <code>grupo_id</code>.</li>
+    <li><b>Tamanho de cada grupo:</b> em <code>membros.csv</code>, conte só <code>situacao = Atual</code>, agrupado por grupo.</li>
+    <li><b>Painel público:</b> use <code>indicadores_rh.csv</code> em vez de <code>membros.csv</code>: mesmos totais, sem nomes.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Primeiros números</div>
+  <h2>O que os dados já mostram</h2>
+  <h3>Grupos por grande área</h3>
+  <div class="bars">
+    <div class="bar"><span>Ciências da Saúde</span><i style="width:100%"></i><em>100</em></div>
+    <div class="bar"><span>Ciências Humanas</span><i style="width:53%"></i><em>53</em></div>
+    <div class="bar"><span>Ciências Biológicas</span><i style="width:29%"></i><em>29</em></div>
+    <div class="bar"><span>Ciências Sociais Aplicadas</span><i style="width:27%"></i><em>27</em></div>
+    <div class="bar"><span>Engenharias</span><i style="width:20%"></i><em>20</em></div>
+    <div class="bar"><span>Ciências Exatas e da Terra</span><i style="width:18%"></i><em>18</em></div>
+    <div class="bar"><span>Linguística, Letras e Artes</span><i style="width:13%"></i><em>13</em></div>
+    <div class="bar"><span>Agrárias e outras</span><i style="width:2%"></i><em>2</em></div>
+  </div>
+  <h3>Membros por tipo</h3>
+  <div class="bars">
+    <div class="bar"><span>Estudantes</span><i style="width:100%"></i><em style="width:auto">12.997</em></div>
+    <div class="bar"><span>Pesquisadores</span><i style="width:34.3%"></i><em>4.456</em></div>
+    <div class="bar"><span>Técnicos</span><i style="width:2.1%"></i><em>275</em></div>
+    <div class="bar"><span>Colaboradores estrangeiros</span><i style="width:.5%"></i><em>65</em></div>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Situação do grupo</th><th style="text-align:right">Grupos</th></tr></thead>
+    <tbody>
+      <tr><td>Certificado</td><td class="n">224</td></tr>
+      <tr><td>Em preenchimento</td><td class="n">28</td></tr>
+      <tr><td>Certificado, sem atualização há mais de 12 meses</td><td class="n">8</td></tr>
+      <tr><td>Aguardando certificação</td><td class="n">2</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Por década de formação: 1 grupo nos anos 1980, 4 nos 1990, 60 nos 2000, 103 nos 2010 e 94 de 2020 em diante.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Limites</div>
+  <h2>O que ainda falta resolver</h2>
+  <ul style="margin:0;padding-left:1.2em;display:grid;gap:8px;max-width:65ch">
+    <li><b>Unidade da UPE:</b> o campo é texto livre e falta em 58 grupos. Para cruzar com as 20 unidades do sistema é preciso uma tabela de equivalência.</li>
+    <li><b>Ligação com os docentes:</b> o ID Lattes dos membros não aparece como link direto (o botão é um POST), então ainda não dá para ligar um membro a um docente do sistema.</li>
+    <li><b>Dados pessoais:</b> os CSVs têm nomes de pessoas. Ficam só na máquina, fora de qualquer repositório. Para painéis, bastam totais.</li>
+    <li><b>Atualização:</b> é uma foto de 23/11/2026. Para atualizar, roda-se o script de novo (cerca de 25 minutos).</li>
+    <li><b>Decisão pendente:</b> se os grupos entram no sistema de gestão (tela de grupos) ou no painel do Observatório.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Para rodar</div>
+  <pre>cd dgp-grupos
+~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py            # coleta completa
+~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py --limite 3 # teste rápido
+~/.venvs/playwright/bin/python -I extrair_grupos_dgp.py --ver      # mostra o navegador</pre>
+</section>
+
+<footer>Fonte: Diretório dos Grupos de Pesquisa do CNPq (dgp.cnpq.br), consulta de 23/11/2026, filtro Instituição = UPE. Esta página traz só totais; nenhum nome de pessoa.</footer>
+</div>
