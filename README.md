@@ -45,6 +45,24 @@ docker run --rm -v "$PWD/saida:/app/saida" scraper-dgp --limite 3    # outras op
 
 Sugestão de uso: o Sistema de Gestão de Pesquisa agenda a execução (uma vez por mês é suficiente: os grupos mudam pouco), lê a última linha e, se houver novidades, importa o `novidades.json`.
 
+## Execução automática (GitHub Actions)
+
+O workflow [`.github/workflows/atualizar-grupos.yml`](.github/workflows/atualizar-grupos.yml) roda **todo dia 1, às 05:00 UTC**, e também sob demanda (aba Actions, "Run workflow").
+
+1. Copia a última rodada guardada em `cache/ultima-rodada/grupos.json` para servir de comparação (o runner começa vazio).
+2. Roda `extrair_grupos_dgp.py --atualizar` (cerca de 25 min).
+3. Se a extração trouxe pelo menos 80% dos grupos da anterior, troca o cache e grava no repositório:
+   - `cache/ultima-rodada/grupos.json`: os grupos da rodada (a próxima comparação parte daqui);
+   - `cache/ultima-rodada/novidades.json`: o que mudou (novos, removidos, alterados);
+   - `cache/ultima-rodada/resumo.json`: a linha de resumo.
+4. Guarda a rodada completa (planilhas) como artefato por 30 dias.
+
+O **Sistema de Gestão de Pesquisa** pode ler `cache/ultima-rodada/novidades.json` (ou o `resumo.json`, mais leve) em vez de rodar o extrator.
+
+No teste manual, o campo `limite` roda só alguns grupos e **não** atualiza o cache.
+
+> O `cache/` tem nomes de líderes e membros (dados públicos do Diretório do CNPq). O repositório deve ficar **privado**.
+
 ## Saída
 
 Em `saida/` (separador `;`, UTF-8 com BOM): `grupos.csv`, `linhas_de_pesquisa.csv`, `membros.csv`, `instituicoes_parceiras.csv`, `incts_parceiras.csv`, `indicadores_rh.csv`, `redes_e_sites.csv` e `grupos.json`.

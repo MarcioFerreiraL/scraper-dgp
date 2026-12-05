@@ -1,0 +1,87 @@
+name: Atualizar grupos de pesquisa (DGP/CNPq)
+
+# Extrai de novo os grupos da UPE no Diretório do CNPq, compara com a última rodada guardada em
+# cache/ultima-rodada/ e grava o que mudou em novidades.json (o Sistema de Gestão de Pesquisa lê esse arquivo).
+on:
+  schedule:
+    - cron: '0 5 1 * *'      # dia 1 de cada mês, 05:00 UTC (02:00 em Recife)
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: 'Só os N primeiros grupos (teste). Com limite o cache NÃO é atualizado.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-grupos
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+
+      - name: Rodada anterior (cache versionado)
+        run: |
+          mkdir -p saida/rodadas/0000-cache
+          cp cache/ultima-rodada/grupos.json saida/rodadas/0000-cache/grupos.json
+
+      - name: Extrair e comparar
+        env:
+          LIMITE: ${{ github.event.inputs.limite }}
+        run: |
+          set -o pipefail
+          ARGS="--atualizar"
+          [ -n "$LIMITE" ] && ARGS="$ARGS --limite $LIMITE"
+          python extrair_grupos_dgp.py $ARGS | tee saida/execucao.txt
+          tail -n 1 saida/execucao.txt > saida/resumo.json
+          { echo '### Resumo da rodada'; echo '```json'; cat saida/resumo.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Conferir antes de trocar o cache
+        id: conferir
+        env:
+          LIMITE: ${{ github.event.inputs.limite }}
+        run: |
+          RODADA="$(ls -d saida/rodadas/20* | sort | tail -n 1)"
+          echo "rodada=$RODADA" >> "$GITHUB_OUTPUT"
+          python - "$RODADA" <<'PY'
+          import json, sys, os
+          nova = json.load(open(sys.argv[1] + '/grupos.json', encoding='utf-8'))
+          antiga = json.load(open('cache/ultima-rodada/grupos.json', encoding='utf-8'))
+          print('grupos: antes', len(antiga), '| agora', len(nova))
+          if os.environ.get('LIMITE'):
+              print('teste com limite: cache não será atualizado'); open(os.environ['GITHUB_OUTPUT'], 'a').write('gravar=nao\n')
+          elif len(nova) < 0.8 * len(antiga):
+              sys.exit('extração com muito menos grupos que a anterior: não vou trocar o cache')
+          else:
+              open(os.environ['GITHUB_OUTPUT'], 'a').write('gravar=sim\n')
+          PY
+
+      - name: Gravar no repositório
+        if: steps.conferir.outputs.gravar == 'sim'
+        run: |
+          RODADA="${{ steps.conferir.outputs.rodada }}"
+          cp "$RODADA/grupos.json" cache/ultima-rodada/grupos.json
+          [ -f "$RODADA/novidades.json" ] && cp "$RODADA/novidades.json" cache/ultima-rodada/novidades.json
+          cp saida/resumo.json cache/ultima-rodada/resumo.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache/
+          if git diff --cached --quiet; then echo "Sem mudanças nos grupos." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git commit -m "chore: atualiza os grupos de pesquisa ($(basename "$RODADA"))"
+          git push
+
+      - name: Guardar a rodada completa (planilhas) por 30 dias
+        uses: actions/upload-artifact@v4
+        with:
+          name: rodada
+          path: ${{ steps.conferir.outputs.rodada }}
+          retention-days: 30

@@ -1,4 +1,4 @@
-# Dados extraídos têm nomes de pessoas: nunca versionar
+# Dados extraídos têm nomes de pessoas: só cache/ultima-rodada vai para o git (repositório privado)
 saida/
 *.log
 __pycache__/
