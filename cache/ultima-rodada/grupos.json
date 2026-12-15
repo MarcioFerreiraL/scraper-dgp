@@ -1,5 +1,539 @@
 [
  {
+  "titulo": "Estudos sobre Representações, Alteridades e Subjetividades (ERAS)",
+  "secoes": [
+   {
+    "secao": "Identificação",
+    "campos": {
+     "Situação do grupo": "Certificado",
+     "Ano de formação": "2023",
+     "Data da Situação": "30/01/2024 10:16",
+     "Data do último envio": "11/12/2026 17:53",
+     "Líder(es) do grupo": "Rafaella Cristina Alves Teotônio; Theresa Katarina Souza e Silva Bachmann",
+     "Área predominante": "Lingüística, Letras e Artes; Letras",
+     "Instituição do grupo": "Universidade de Pernambuco - UPE",
+     "Unidade": "Campus Mata Norte"
+    },
+    "tabelas": [],
+    "texto": ""
+   },
+   {
+    "secao": "Endereço / Contato",
+    "campos": {
+     "Logradouro": "Nazaré Mata",
+     "Número": "s/n",
+     "Complemento": "",
+     "Bairro": "Nazaré da Mata",
+     "UF": "PE",
+     "Localidade": "Nazaré da Mata",
+     "CEP": "55800000",
+     "Caixa Postal": "",
+     "Latitude": "0.0",
+     "Longitude": "0.0",
+     "Telefone": "(81) 99880-0771",
+     "Fax": "()",
+     "Contato do grupo": "rafaella.cristina@upe.br",
+     "Website": "https://www.instagram.com/eras.upe/"
+    },
+    "tabelas": [],
+    "texto": "Endereço Localização geográfica Contato do grupo"
+   },
+   {
+    "secao": "Repercussões",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Rede de pesquisa",
+       "Website/Blog"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": "Repercussões dos trabalhos do grupo O ERAS é um grupo de pesquisa vinculado à Universidade de Pernambuco e ao PPGL-UFPE. O grupo tem como escopo a investigação acerca das literaturas de diversos países, a partir das críticas decolonial e pós-colonial, além das perspectivas das teorias feministas e de gênero. A produção bibliográfica dos integrantes do ERAS pode ser encontrada em Revistas acadêmicas A e B, como os periódicos Nau Literária, Via Atlântica, Abril, Fórum de Identidades, Investigações, Itinerários, dentre outros. Além disso, temos um livro organizado pela editora do IFS, intitulado, O lugar do Outro: representações da alteridade na Literatura: https://ifs.edu.br/images/EDIFS/ebooks/2021/O_Lugar_do_Outro.pdf No ano de 2024 foi publicado o livro Valter Hugo Mãe: filho de mil homens e mil mulheres de autoria da líder do grupo a Profa. Dra. Rafaella Teotônio. Outra publicação é o dossiê Por que escrevem as mulheres? Organizado pelo grupo e disponível na revista Fórum de Identidades. Participação em redes de pesquisa"
+   },
+   {
+    "secao": "Linhas de pesquisa",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Nome da linha de pesquisa",
+       "Quantidade de Estudantes",
+       "Quantidade de Pesquisadores",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Escritas de si, gênero e subalternidades",
+         "11",
+         "4",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Memória, História, Espaço e (De)Colonialidades",
+         "14",
+         "5",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Tradução: teoria, técnica e práticas culturais",
+         "2",
+         "3",
+         ""
+        ]
+       }
+      ]
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "Recursos humanos",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Pesquisadores",
+       "Titulação máxima",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Alexandre Furtado de Albuquerque Correa",
+         "Doutorado",
+         "22/04/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Frederico José Machado da Silva",
+         "Doutorado",
+         "09/12/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Haissa de Farias Vitoriano Pereira",
+         "Mestrado",
+         "03/06/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jocelaine Oliveira dos Santos",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Lilian Barbosa",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Rafaella Cristina Alves Teotônio",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ricardo César Almeda Ferreira",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Theresa Katarina Souza e Silva Bachmann",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Tiago Barbosa da Silva",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "cabecalho": [
+       "Estudantes",
+       "Nível de Treinamento",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Ambrose Luna Ferreira de Carvalho",
+         "Graduação",
+         "12/09/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Débora Vitória Pereira dos Santos",
+         "Graduação",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Edmilly dos Santos Prado",
+         "Graduação",
+         "09/12/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ellen Karollyne Tavares da Silva",
+         "Mestrado Profissional",
+         "28/11/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Erandi Vicente da Silva Junior",
+         "Graduação",
+         "12/09/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Fernanda Yara da Silva",
+         "Graduação",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Flávio Rodrigues de Oliveira Cabral Júnior",
+         "Graduação",
+         "12/09/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ingrid Bezerra Banholzer",
+         "Graduação",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jair Vieira de Andrade Junior",
+         "Mestrado Profissional",
+         "28/11/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jeieli Vitória de Lima Santana",
+         "Graduação",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "João Pedro da Cunha de Almeida",
+         "Doutorado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Juliana Virgínia Barbosa da Silva",
+         "Mestrado",
+         "12/09/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jussara da Silveira Fidelis Querino",
+         "Mestrado",
+         "15/05/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Kauanny Maravilha da Silva",
+         "Graduação",
+         "28/11/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Monique Vitória Santos Rodrigues",
+         "Mestrado",
+         "15/05/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Naamã de Araujo Andrade",
+         "Graduação",
+         "12/09/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Rani Maria Berthoulini Figueira",
+         "Graduação",
+         "28/11/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Rebeca Rayane de Albuquerque Silva",
+         "Graduação",
+         "28/11/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ruben Claudionor dos Santos",
+         "Mestrado",
+         "18/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Urania Alves da Fonseca",
+         "Mestrado Profissional",
+         "28/11/2025",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "cabecalho": [
+       "Técnicos",
+       "Formação acadêmica",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": []
+     },
+     {
+      "cabecalho": [
+       "Colaboradores estrangeiros",
+       "País",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": []
+     },
+     {
+      "cabecalho": [
+       "Pesquisadores",
+       "Período de participação no grupo",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "João Pedro da Cunha de Almeida",
+         "De 18/12/2023 a 23/01/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Juliana Virgínia Barbosa da Silva",
+         "De 12/09/2024 a 23/01/2025",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "cabecalho": [
+       "Estudantes",
+       "Período de participação no grupo",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "João Pedro da Cunha de Almeida",
+         "De 18/12/2023 a 23/01/2025",
+         ""
+        ]
+       }
+      ]
+     }
+    ],
+    "texto": "Egressos"
+   },
+   {
+    "secao": "Instituições parceiras relatadas pelo grupo",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Nome da Instituição Parceira",
+       "Sigla",
+       "UF",
+       "Ações"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "INCTs parceiras relatadas pelo grupo",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Nome da INCT Parceira"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "Indicadores de recursos humanos do grupo",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Formação acadêmica",
+       "Pesquisadores",
+       "Estudantes",
+       "Técnicos",
+       "Colaboradores estrangeiros",
+       "Total"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Doutorado",
+         "8",
+         "1",
+         "0",
+         "0",
+         "9"
+        ]
+       },
+       {
+        "valores": [
+         "Mestrado",
+         "1",
+         "3",
+         "0",
+         "0",
+         "4"
+        ]
+       },
+       {
+        "valores": [
+         "Mestrado Profissional",
+         "0",
+         "3",
+         "0",
+         "0",
+         "3"
+        ]
+       },
+       {
+        "valores": [
+         "Graduação",
+         "0",
+         "8",
+         "0",
+         "0",
+         "8"
+        ]
+       },
+       {
+        "valores": [
+         "Outros",
+         "0",
+         "5",
+         "0",
+         "0",
+         "5"
+        ]
+       }
+      ]
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "Equipamentos e Softwares Relevantes",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Equipamentos",
+       "Ações"
+      ],
+      "linhas": []
+     },
+     {
+      "cabecalho": [
+       "Softwares",
+       "Ações"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": "O grupo de pesquisa possui equipamentos de P&D próprios e que não fazem parte de laboratório/infraestrutura de pesquisa da instituição, com valor superior a R$100 mil? Não O grupo de pesquisa possui softwares utilizados nas atividades de P&D? Não"
+   }
+  ],
+  "id": "4922670880617141",
+  "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4922670880617141",
+  "nome_busca": "Estudos sobre Representações, Alteridades e Subjetividades (ERAS)"
+ },
+ {
   "titulo": "A CULTURA DA INFÂNCIA NAS POLÍTICAS E PRÁTICAS PEDAGÓGICAS NA EDUCAÇÃO INFANTIL",
   "secoes": [
    {
@@ -3592,20 +4126,20 @@
         "valores": [
          "Graduação",
          "0",
-         "16",
+         "15",
          "0",
          "0",
-         "16"
+         "15"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
+         "3"
         ]
        }
       ]
@@ -3958,7 +4492,7 @@
        {
         "valores": [
          "Alessandra Maria Barbosa de Souza Nascimento",
-         "Especialização",
+         "Mestrado",
          "07/12/2025",
          ""
         ]
@@ -4819,10 +5353,10 @@
         "valores": [
          "Mestrado",
          "2",
-         "5",
+         "6",
          "5",
          "0",
-         "12"
+         "13"
         ]
        },
        {
@@ -4849,10 +5383,10 @@
         "valores": [
          "Outros",
          "0",
-         "4",
+         "3",
          "0",
          "0",
-         "4"
+         "3"
         ]
        }
       ]
@@ -4895,8 +5429,8 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2010",
      "Data da Situação": "08/04/2014 02:17",
-     "Data do último envio": "11/11/2025 12:02",
-     "Líder(es) do grupo": "Adjair Alves; Maria Giseuda de Barros Machado",
+     "Data do último envio": "11/12/2026 20:16",
+     "Líder(es) do grupo": "Adjair Alves; Aldenor Alves Soares",
      "Área predominante": "Ciências Humanas; Educação",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
      "Unidade": ""
@@ -11507,7 +12041,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2026",
      "Data da Situação": "07/10/2026 09:22",
-     "Data do último envio": "23/11/2026 10:52",
+     "Data do último envio": "10/12/2026 08:23",
      "Líder(es) do grupo": "Romildo Alves Berenguer",
      "Área predominante": "Engenharias; Engenharia Civil",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -11567,7 +12101,7 @@
         "valores": [
          "Materiais avançados de alto desempenho, durabilidade e inovação",
          "6",
-         "8",
+         "9",
          ""
         ]
        },
@@ -11681,6 +12215,14 @@
          "Samuel Jônatas de Castro Lopes",
          "Doutorado",
          "09/10/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Sérgio José Priori Jovino Marques Filho",
+         "Doutorado",
+         "10/12/2026",
          ""
         ]
        },
@@ -11938,11 +12480,11 @@
        {
         "valores": [
          "Doutorado",
-         "13",
+         "14",
          "0",
          "0",
          "1",
-         "14"
+         "15"
         ]
        },
        {
@@ -13172,7 +13714,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2006",
      "Data da Situação": "14/10/2013 09:27",
-     "Data do último envio": "24/03/2026 11:22",
+     "Data do último envio": "12/12/2026 19:07",
      "Líder(es) do grupo": "Marcus Vitor Diniz de Carvalho; Evelyne Pessoa Soriano",
      "Área predominante": "Ciências da Saúde; Medicina",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -13238,14 +13780,6 @@
        },
        {
         "valores": [
-         "Auditoria",
-         "5",
-         "1",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Ciências e Perícias Forenses",
          "0",
          "3",
@@ -13304,7 +13838,7 @@
         "valores": [
          "Trauma - aspectos Forenses, Médicos e Odontológicos",
          "0",
-         "6",
+         "4",
          ""
         ]
        },
@@ -13312,7 +13846,7 @@
         "valores": [
          "Violência",
          "12",
-         "11",
+         "9",
          ""
         ]
        }
@@ -13362,14 +13896,6 @@
          "Antonio Azoubel Antunes",
          "Doutorado",
          "04/11/2019",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Arnaldo de França Caldas Junior",
-         "Doutorado",
-         "Anterior a abril de 2014",
          ""
         ]
        },
@@ -13426,14 +13952,6 @@
          "José Rodrigues Laureano Filho",
          "Doutorado",
          "11/04/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Luiz Gutenberg Toledo de Miranda Coelho Junior",
-         "Doutorado",
-         "Anterior a abril de 2014",
          ""
         ]
        },
@@ -13545,14 +14063,6 @@
        },
        {
         "valores": [
-         "Antonio de Padua Vieira Cavalcanti",
-         "Mestrado",
-         "28/02/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Carmen Silvia Arraes de Alencar Valença",
          "Mestrado",
          "27/02/2023",
@@ -13617,14 +14127,6 @@
        },
        {
         "valores": [
-         "Jose Vital Alves Cabral",
-         "Mestrado",
-         "28/02/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Katyane Tabosa Mendes da Silva",
          "Doutorado",
          "27/02/2023",
@@ -13641,25 +14143,9 @@
        },
        {
         "valores": [
-         "Lígia Ferreira Costa",
-         "Doutorado",
-         "28/02/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Lílian Braga do Nascimento",
          "Mestrado",
          "11/04/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Márcia Andréa Albuquerque Santos de Mendonça",
-         "Especialização",
-         "28/02/2023",
          ""
         ]
        },
@@ -13692,14 +14178,6 @@
          "Marina Flora Ferreira de Albertim",
          "Graduação",
          "24/03/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Mauro Santos Fernandes de Oliveira Júnior",
-         "Especialização",
-         "28/02/2023",
          ""
         ]
        },
@@ -13789,6 +14267,20 @@
       "linhas": [
        {
         "valores": [
+         "Adriana Conrado de Almeida",
+         "De Não informada a 05/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Arnaldo de França Caldas Junior",
+         "De Não informada a 12/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Bruno Manoel Viana de Araujo",
          "De Não informada a 08/05/2018",
          ""
@@ -13833,6 +14325,13 @@
         "valores": [
          "Lenira Lima Guimaraes",
          "De Não informada a 28/02/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Luiz Gutenberg Toledo de Miranda Coelho Junior",
+         "De Não informada a 12/12/2026",
          ""
         ]
        },
@@ -13910,6 +14409,13 @@
        },
        {
         "valores": [
+         "Alessandra Danierd de Albuquerque",
+         "De 27/02/2023 a 12/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Ana Beatriz Vasconcelos Lima Araújo",
          "De Não informada a 04/11/2019",
          ""
@@ -13940,6 +14446,13 @@
         "valores": [
          "André Mateus da Veiga Feitosa",
          "De Não informada a 08/05/2018",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Antonio de Padua Vieira Cavalcanti",
+         "De 28/02/2023 a 05/12/2026",
          ""
         ]
        },
@@ -14113,6 +14626,13 @@
        },
        {
         "valores": [
+         "Jose Vital Alves Cabral",
+         "De 28/02/2023 a 12/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Joyse Breenzinckr Ferreira",
          "De Não informada a 15/02/2016",
          ""
@@ -14148,6 +14668,13 @@
        },
        {
         "valores": [
+         "Lígia Ferreira Costa",
+         "De 28/02/2023 a 05/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Lívia Dias Barros",
          "De 04/11/2019 a 28/02/2023",
          ""
@@ -14171,6 +14698,13 @@
         "valores": [
          "Marcella Rebouças Campelo Dueire Miranda",
          "De Não informada a 08/05/2018",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Márcia Andréa Albuquerque Santos de Mendonça",
+         "De 28/02/2023 a 05/12/2026",
          ""
         ]
        },
@@ -14232,6 +14766,13 @@
        },
        {
         "valores": [
+         "Mauro Santos Fernandes de Oliveira Júnior",
+         "De 28/02/2023 a 05/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Mirella Luíza Santos Lira Oliveira",
          "De 28/02/2023 a 25/03/2025",
          ""
@@ -14255,6 +14796,13 @@
         "valores": [
          "Nathallya Tayanny Barros e Silva",
          "De Não informada a 15/02/2016",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Nathaly Alves Cavalcante",
+         "De 27/02/2023 a 12/12/2026",
          ""
         ]
        },
@@ -14437,21 +14985,21 @@
        {
         "valores": [
          "Doutorado",
-         "16",
-         "8",
+         "14",
+         "7",
          "0",
          "1",
-         "25"
+         "22"
         ]
        },
        {
         "valores": [
          "Mestrado",
          "0",
-         "4",
+         "3",
          "0",
          "0",
-         "4"
+         "3"
         ]
        },
        {
@@ -14488,10 +15036,10 @@
         "valores": [
          "Outros",
          "0",
-         "16",
+         "13",
          "0",
          "0",
-         "16"
+         "13"
         ]
        }
       ]
@@ -19851,7 +20399,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2013",
      "Data da Situação": "15/04/2014 17:53",
-     "Data do último envio": "16/09/2026 19:38",
+     "Data do último envio": "10/12/2026 18:55",
      "Líder(es) do grupo": "Gevson Silva Andrade; Ana Regina Marinho Dantas Barboza da Rocha Serafim",
      "Área predominante": "Ciências Humanas; Geografia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -19910,7 +20458,7 @@
        {
         "valores": [
          "EDUCAÇÃO, GESTÃO E ORDENAMENTO DO TERRITÓRIO",
-         "15",
+         "30",
          "8",
          ""
         ]
@@ -19918,8 +20466,8 @@
        {
         "valores": [
          "NOVAS CONFIGURAÇÕES URBANAS E QUALIDADE DE VIDA.",
-         "7",
          "5",
+         "3",
          ""
         ]
        }
@@ -19961,14 +20509,6 @@
          "Ana Regina Marinho Dantas Barboza da Rocha Serafim",
          "Doutorado",
          "Anterior a abril de 2014",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Clélio Cristiano dos Santos",
-         "Doutorado",
-         "22/12/2020",
          ""
         ]
        },
@@ -20022,14 +20562,6 @@
        },
        {
         "valores": [
-         "Sandra Simone Moraes de Araújo",
-         "Doutorado",
-         "29/07/2014",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Solange Fernandes Soares Coutinho",
          "Mestrado",
          "20/03/2020",
@@ -20048,17 +20580,17 @@
       "linhas": [
        {
         "valores": [
-         "André Soares da Fonseca",
-         "Especialização",
-         "01/08/2023",
+         "Abraão Ramos da Silva",
+         "Mestrado",
+         "10/12/2026",
          ""
         ]
        },
        {
         "valores": [
-         "Andresa Maria Mendes da Silva",
-         "Especialização",
-         "Anterior a abril de 2014",
+         "Ana Regina Gouveia dos Santos de Araújo",
+         "Mestrado Profissional",
+         "10/12/2026",
          ""
         ]
        },
@@ -20072,17 +20604,65 @@
        },
        {
         "valores": [
-         "Ayane Stefane Lourenço Marques",
-         "Graduação",
-         "01/08/2023",
+         "Bruno Tobias Martins",
+         "Mestrado Profissional",
+         "10/12/2026",
          ""
         ]
        },
        {
         "valores": [
-         "Ingrid Camile de Lima Barbosa",
+         "Carlos Fernandes Alves de Lima",
+         "Mestrado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Edinalva Barboza da Silva",
+         "Mestrado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Edineide Serafina da Silva Souza",
+         "Mestrado Profissional",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Eduardo Gaspar Chaves Cavalcanti da Silva",
+         "Doutorado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Erick Francis Fernandes Rangel",
+         "Especialização",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Gabriel Rodrigues da Silva França",
          "Graduação",
-         "01/08/2023",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Givaneide Ribeiro de Miranda",
+         "Mestrado",
+         "10/12/2026",
          ""
         ]
        },
@@ -20096,9 +20676,17 @@
        },
        {
         "valores": [
-         "Jullio César Cordeiro de Vasconcelos Ferreira Barros",
+         "Jeniffer Vitória Da Silva",
+         "Graduação",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jonatas Nicácio Cardoso da Silva",
          "Mestrado Profissional",
-         "01/08/2023",
+         "10/12/2026",
          ""
         ]
        },
@@ -20112,14 +20700,6 @@
        },
        {
         "valores": [
-         "Kayne Izadora de Oliveira Santos",
-         "Especialização",
-         "22/12/2020",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Larissa Batista de Amorim Santana",
          "Mestrado",
          "01/08/2023",
@@ -20128,9 +20708,9 @@
        },
        {
         "valores": [
-         "Lucas Henrique Oliveira da Silva",
-         "Especialização",
-         "01/08/2023",
+         "Lucas Gabriel Batista Heleno da Silva",
+         "Graduação",
+         "10/12/2026",
          ""
         ]
        },
@@ -20152,9 +20732,9 @@
        },
        {
         "valores": [
-         "Maria Liliane Campos Ramos",
-         "Especialização",
-         "02/06/2016",
+         "Maria Isabel Lima Farias",
+         "Graduação",
+         "10/12/2026",
          ""
         ]
        },
@@ -20171,6 +20751,14 @@
          "Naiza Georgia Nunes de Lira",
          "Mestrado",
          "01/08/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Paulo Bandeira de Lima",
+         "Doutorado",
+         "10/12/2026",
          ""
         ]
        },
@@ -20203,6 +20791,38 @@
          "Risoaldo José da Silva",
          "Especialização",
          "01/08/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Rosiane Josefa de Lima Araújo",
+         "Especialização",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Suênnia Keylla de Araújo Lima",
+         "Doutorado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Tarcísio Alves de Lima",
+         "Mestrado Profissional",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Valéria Barboza Vasconcelos",
+         "Mestrado",
+         "10/12/2026",
          ""
         ]
        },
@@ -20275,6 +20895,13 @@
        },
        {
         "valores": [
+         "Clélio Cristiano dos Santos",
+         "De 22/12/2020 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Djalma Silva Guimarães Júnior",
          "De Não informada a 15/09/2014",
          ""
@@ -20321,6 +20948,13 @@
          "De Não informada a 17/08/2017",
          ""
         ]
+       },
+       {
+        "valores": [
+         "Sandra Simone Moraes de Araújo",
+         "De 29/07/2014 a 10/12/2026",
+         ""
+        ]
        }
       ]
      },
@@ -20349,6 +20983,27 @@
         "valores": [
          "Ananda de Albuquerque Moraes",
          "De 05/05/2015 a 26/10/2016",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Andresa Maria Mendes da Silva",
+         "De Não informada a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "André Soares da Fonseca",
+         "De 01/08/2023 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ayane Stefane Lourenço Marques",
+         "De 01/08/2023 a 10/12/2026",
          ""
         ]
        },
@@ -20473,6 +21128,13 @@
        },
        {
         "valores": [
+         "Ingrid Camile de Lima Barbosa",
+         "De 01/08/2023 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Ítalo de Souza Florentino",
          "De 03/07/2019 a 12/03/2026",
          ""
@@ -20515,8 +21177,29 @@
        },
        {
         "valores": [
+         "Jullio César Cordeiro de Vasconcelos Ferreira Barros",
+         "De 01/08/2023 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Kayne Izadora de Oliveira Santos",
+         "De 22/12/2020 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Layssa Eulina Ribeiro da Silva Santos",
          "De 21/02/2015 a 09/05/2019",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Lucas Henrique Oliveira da Silva",
+         "De 01/08/2023 a 10/12/2026",
          ""
         ]
        },
@@ -20531,6 +21214,13 @@
         "valores": [
          "Maria Carolina Moraes do Nascimento",
          "De Não informada a 05/05/2015",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Maria Liliane Campos Ramos",
+         "De 02/06/2016 a 10/12/2026",
          ""
         ]
        },
@@ -20683,31 +21373,31 @@
        {
         "valores": [
          "Doutorado",
-         "11",
-         "2",
+         "9",
+         "5",
          "0",
          "0",
-         "13"
+         "14"
         ]
        },
        {
         "valores": [
          "Mestrado",
          "1",
-         "0",
+         "3",
          "2",
          "0",
-         "3"
+         "6"
         ]
        },
        {
         "valores": [
          "Mestrado Profissional",
          "0",
-         "3",
+         "8",
          "0",
          "0",
-         "3"
+         "8"
         ]
        },
        {
@@ -20724,20 +21414,20 @@
         "valores": [
          "Graduação",
          "0",
-         "1",
+         "5",
          "0",
          "0",
-         "1"
+         "5"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "15",
+         "11",
          "0",
          "0",
-         "15"
+         "11"
         ]
        }
       ]
@@ -24726,7 +25416,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2016",
      "Data da Situação": "06/02/2017 15:01",
-     "Data do último envio": "03/12/2025 16:00",
+     "Data do último envio": "03/12/2026 00:26",
      "Líder(es) do grupo": "Isabele Bandeira de Moraes D'Angelo; Giorge André Lando",
      "Área predominante": "Ciências Sociais Aplicadas; Direito",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -28509,7 +29199,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2023",
      "Data da Situação": "23/01/2024 09:48",
-     "Data do último envio": "24/12/2025 16:33",
+     "Data do último envio": "27/11/2026 16:47",
      "Líder(es) do grupo": "Francisco Alfredo Bandeira e Farias",
      "Área predominante": "Ciências da Saúde; Medicina",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -28568,8 +29258,8 @@
        {
         "valores": [
          "Doenças Endocrino-Metabolicas",
-         "14",
-         "4",
+         "16",
+         "3",
          ""
         ]
        }
@@ -28611,14 +29301,6 @@
          "Maria Elba Bandeira de Farias",
          "Doutorado",
          "09/12/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Narriane Chaves Pereira de Holanda",
-         "Doutorado",
-         "07/08/2023",
          ""
         ]
        }
@@ -28682,6 +29364,14 @@
        },
        {
         "valores": [
+         "Gabriela Vasconcelos Antero",
+         "Graduação",
+         "27/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Jessica Myrian de Amorim Garcia",
          "Doutorado",
          "10/04/2023",
@@ -28693,6 +29383,14 @@
          "Lucian Batista de Oliveira",
          "Doutorado",
          "10/04/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Luiza Brito Lucena",
+         "Graduação",
+         "27/11/2026",
          ""
         ]
        },
@@ -28794,6 +29492,13 @@
        },
        {
         "valores": [
+         "Narriane Chaves Pereira de Holanda",
+         "De 07/08/2023 a 27/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Pompéia Freire da Silva",
          "De 10/04/2023 a 20/04/2023",
          ""
@@ -28866,11 +29571,11 @@
        {
         "valores": [
          "Doutorado",
-         "4",
+         "3",
          "3",
          "0",
          "0",
-         "7"
+         "6"
         ]
        },
        {
@@ -28887,10 +29592,10 @@
         "valores": [
          "Graduação",
          "0",
-         "5",
+         "7",
          "0",
          "0",
-         "5"
+         "7"
         ]
        },
        {
@@ -29109,7 +29814,7 @@
        {
         "valores": [
          "Geysa Karla Alves Galvão",
-         "Mestrado",
+         "Mestrado Profissional",
          "28/04/2026",
          ""
         ]
@@ -29547,20 +30252,20 @@
         "valores": [
          "Mestrado",
          "0",
-         "4",
+         "3",
          "0",
          "0",
-         "4"
+         "3"
         ]
        },
        {
         "valores": [
          "Mestrado Profissional",
          "0",
-         "1",
+         "2",
          "0",
          "0",
-         "1"
+         "2"
         ]
        },
        {
@@ -29623,7 +30328,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2019",
      "Data da Situação": "01/05/2024 09:41",
-     "Data do último envio": "11/12/2025 13:53",
+     "Data do último envio": "02/12/2026 09:02",
      "Líder(es) do grupo": "Dione Tavares Maciel",
      "Área predominante": "Ciências da Saúde; Medicina",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -29938,7 +30643,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2019",
      "Data da Situação": "09/07/2019 10:14",
-     "Data do último envio": "05/12/2025 12:27",
+     "Data do último envio": "05/12/2026 00:33",
      "Líder(es) do grupo": "Hiram Marinho Falcão; Ana Carolina de Carvalho Correia",
      "Área predominante": "Ciências Biológicas; Biologia Geral",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -32994,9 +33699,33 @@
       "linhas": [
        {
         "valores": [
+         "Ana Maria Xavier de Melo Santos",
+         "Doutorado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Gildo Lopes de Souza",
+         "Doutorado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Jobison dos Reis Bispo",
          "Mestrado Profissional",
          "13/10/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Lyza Gennifer Moreira de Barros",
+         "Mestrado",
+         "10/12/2026",
          ""
         ]
        },
@@ -33021,6 +33750,14 @@
          "Nathalie Costa Nascimento",
          "Mestrado",
          "13/10/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Plínio Xavier de Figueirôa",
+         "Doutorado",
+         "10/12/2026",
          ""
         ]
        }
@@ -33119,10 +33856,10 @@
         "valores": [
          "Doutorado",
          "8",
+         "3",
          "0",
          "0",
-         "0",
-         "8"
+         "11"
         ]
        },
        {
@@ -33159,10 +33896,10 @@
         "valores": [
          "Outros",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
+         "3"
         ]
        }
       ]
@@ -35127,7 +35864,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2000",
      "Data da Situação": "24/04/2013 22:02",
-     "Data do último envio": "25/11/2025 11:18",
+     "Data do último envio": "25/11/2026 00:21",
      "Líder(es) do grupo": "Mucio Luiz Banja Fernandes; Andrea Karla Pereira da Silva",
      "Área predominante": "Ciências Exatas e da Terra; Oceanografia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -44236,7 +44973,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2025",
      "Data da Situação": "26/09/2025 15:14",
-     "Data do último envio": "10/12/2025 15:56",
+     "Data do último envio": "10/12/2026 00:10",
      "Líder(es) do grupo": "Marcus Augusto Vasconcelos Araújo",
      "Área predominante": "Ciências Sociais Aplicadas; Administração",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -56487,7 +57224,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2013",
      "Data da Situação": "03/12/2013 11:11",
-     "Data do último envio": "13/10/2026 12:10",
+     "Data do último envio": "14/12/2026 15:16",
      "Líder(es) do grupo": "Maria Rejane Ferreira da Silva; Luciene Rodrigues Barbosa",
      "Área predominante": "Ciências da Saúde; Saúde Coletiva",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -56546,7 +57283,7 @@
        {
         "valores": [
          "Vigilância em Saúde",
-         "3",
+         "2",
          "5",
          ""
         ]
@@ -56554,8 +57291,8 @@
        {
         "valores": [
          "Avaliação de Políticas e de sistemas de saúde",
-         "2",
-         "5",
+         "1",
+         "6",
          ""
         ]
        },
@@ -56563,14 +57300,14 @@
         "valores": [
          "Popularização e democratização da ciência",
          "1",
-         "2",
+         "3",
          ""
         ]
        },
        {
         "valores": [
          "Redes de Atenção à Saúde",
-         "8",
+         "7",
          "6",
          ""
         ]
@@ -56666,6 +57403,14 @@
        },
        {
         "valores": [
+         "Maria Eduarda Pereira Leite",
+         "Doutorado",
+         "14/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Maria Rejane Ferreira da Silva",
          "Doutorado",
          "Anterior a abril de 2014",
@@ -56748,14 +57493,6 @@
        },
        {
         "valores": [
-         "Maria Priscila da Silva Santos",
-         "Graduação",
-         "02/03/2022",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Milena Fernanda Araújo de Miranda",
          "Graduação",
          "25/05/2026",
@@ -56782,17 +57519,9 @@
       "linhas": [
        {
         "valores": [
-         "Marcos Santos Silva",
+         "Luciano de Brito Marques",
          "Graduação",
-         "06/05/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Maria Clara Remigio Escorel Ribeiro",
-         "Graduação",
-         "06/05/2024",
+         "14/12/2026",
          ""
         ]
        }
@@ -57143,6 +57872,13 @@
        },
        {
         "valores": [
+         "Maria Priscila da Silva Santos",
+         "De 02/03/2022 a 14/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Marina Gomes de Oliveira Cabral",
          "De 06/02/2020 a 24/02/2022",
          ""
@@ -57311,11 +58047,11 @@
        {
         "valores": [
          "Doutorado",
-         "9",
+         "10",
          "0",
          "0",
          "2",
-         "11"
+         "12"
         ]
        },
        {
@@ -57342,10 +58078,10 @@
         "valores": [
          "Graduação",
          "0",
-         "9",
-         "2",
+         "8",
+         "1",
          "0",
-         "11"
+         "9"
         ]
        }
       ]
@@ -60660,7 +61396,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2021",
      "Data da Situação": "16/10/2022 10:34",
-     "Data do último envio": "03/11/2026 07:11",
+     "Data do último envio": "26/11/2026 19:12",
      "Líder(es) do grupo": "Antonio Medeiros Peregrino da Silva",
      "Área predominante": "Ciências da Saúde; Medicina",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -60713,7 +61449,7 @@
        {
         "valores": [
          "Psiquiatria Clínica",
-         "5",
+         "6",
          "9",
          ""
         ]
@@ -60862,6 +61598,14 @@
          "Emanuela Costa Cruz",
          "Graduação",
          "27/05/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ítalo Ximenes Thaumaturgo Barroso",
+         "Graduação",
+         "26/11/2026",
          ""
         ]
        },
@@ -61032,10 +61776,10 @@
         "valores": [
          "Outros",
          "0",
-         "1",
+         "2",
          "0",
          "0",
-         "1"
+         "2"
         ]
        }
       ]
@@ -65721,7 +66465,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2020",
      "Data da Situação": "18/09/2020 11:41",
-     "Data do último envio": "07/05/2026 11:59",
+     "Data do último envio": "09/12/2026 21:33",
      "Líder(es) do grupo": "Ana Paula Veras Sobral; Márcia Maria Fonseca da Silveira",
      "Área predominante": "Ciências da Saúde; Odontologia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -67933,14 +68677,14 @@
   "nome_busca": "Grupo de Estudos Comparados: Literatura e Interculturalismo (Grupec)"
  },
  {
-  "titulo": "Grupo de Estudos dos Fascismos",
+  "titulo": "Grupo de Estudos dos Fascismos e Autoritarismos",
   "secoes": [
    {
     "secao": "Identificação",
     "campos": {
-     "Situação do grupo": "Aguardando certificação",
+     "Situação do grupo": "Em preenchimento",
      "Ano de formação": "2026",
-     "Data da Situação": "06/11/2026 11:02",
+     "Data da Situação": "09/12/2026 14:40",
      "Data do último envio": "06/11/2026 11:02",
      "Líder(es) do grupo": "Luciano Gomes Brazil",
      "Área predominante": "Ciências Humanas; Filosofia",
@@ -68001,7 +68745,15 @@
         "valores": [
          "Estudos do Fascismo",
          "2",
-         "8",
+         "9",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Fenômenos contemporâneos de fascismos e autoritarismos",
+         "0",
+         "0",
          ""
         ]
        }
@@ -68048,6 +68800,14 @@
        },
        {
         "valores": [
+         "Fabio Henrique Duarte",
+         "Doutorado",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Fernando Mattiolli Vieira",
          "Doutorado",
          "21/07/2026",
@@ -68064,14 +68824,6 @@
        },
        {
         "valores": [
-         "Isabela Ferreira de Pinho",
-         "Doutorado",
-         "05/06/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Luciano Gomes Brazil",
          "Doutorado",
          "27/03/2026",
@@ -68083,6 +68835,14 @@
          "Márcio Jarek",
          "Doutorado",
          "05/06/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Marco Aurélio Cardoso",
+         "Doutorado",
+         "09/12/2026",
          ""
         ]
        }
@@ -68223,11 +68983,11 @@
        {
         "valores": [
          "Doutorado",
-         "6",
+         "7",
          "0",
          "0",
          "0",
-         "6"
+         "7"
         ]
        },
        {
@@ -68289,7 +69049,7 @@
   ],
   "id": "2810488449110161",
   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2810488449110161",
-  "nome_busca": "Grupo de Estudos dos Fascismos"
+  "nome_busca": "Grupo de Estudos dos Fascismos e Autoritarismos"
  },
  {
   "titulo": "Grupo de Estudos e Pesquisa - Perspectivas Interdisciplinares em Educação: Saberes, Práticas, Formação e Múltiplas Infâncias",
@@ -69349,7 +70109,7 @@
        },
        {
         "valores": [
-         "Gleicy Karine Nascimento De Araújo-Monteiro",
+         "Gleicy Karine Nascimento De Araújo Monteiro",
          "Doutorado",
          "23/04/2024",
          ""
@@ -72300,7 +73060,7 @@
        {
         "valores": [
          "George Bruce",
-         "Graduação",
+         "Especialização",
          "18/06/2024",
          ""
         ]
@@ -72706,10 +73466,10 @@
         "valores": [
          "Especialização",
          "0",
-         "0",
+         "1",
          "1",
          "0",
-         "1"
+         "2"
         ]
        },
        {
@@ -72726,10 +73486,10 @@
         "valores": [
          "Outros",
          "0",
-         "3",
+         "2",
          "0",
          "0",
-         "3"
+         "2"
         ]
        }
       ]
@@ -72769,9 +73529,9 @@
    {
     "secao": "Identificação",
     "campos": {
-     "Situação do grupo": "Certificado",
+     "Situação do grupo": "Em preenchimento",
      "Ano de formação": "2015",
-     "Data da Situação": "11/04/2016 13:46",
+     "Data da Situação": "03/12/2026 11:14",
      "Data do último envio": "10/09/2026 14:42",
      "Líder(es) do grupo": "Maria Beatriz Araújo Silva; Katiuscia Araújo de Miranda Lopes",
      "Área predominante": "Ciências da Saúde; Enfermagem",
@@ -72847,7 +73607,7 @@
        {
         "valores": [
          "Biologia molecular e celular",
-         "1",
+         "0",
          "1",
          ""
         ]
@@ -72863,7 +73623,7 @@
        {
         "valores": [
          "Estudos epidemiológicos, clínicos e de cuidados de enfermagem em Doenças Infecciosas e Parasitárias",
-         "8",
+         "9",
          "7",
          ""
         ]
@@ -72871,7 +73631,7 @@
        {
         "valores": [
          "HTLV: Linha de cuidado na promoção, prevenção e redução de danos",
-         "3",
+         "1",
          "2",
          ""
         ]
@@ -72887,7 +73647,7 @@
        {
         "valores": [
          "Vigilância de doenças transmitidas por vetores",
-         "5",
+         "2",
          "7",
          ""
         ]
@@ -73033,9 +73793,17 @@
        },
        {
         "valores": [
-         "Brenda Fernanda Vanderley Ferreira da Silva",
-         "Especialização",
-         "13/12/2023",
+         "Aline França Silva",
+         "Graduação",
+         "03/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Danieli Ferreira Torquato",
+         "Graduação",
+         "03/12/2026",
          ""
         ]
        },
@@ -73044,22 +73812,6 @@
          "Dara Stephany Alves Teodório",
          "Mestrado",
          "29/08/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Éllen Amanda de Lira Almeida",
-         "Graduação",
-         "13/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Franciely de Paula Silva",
-         "Graduação",
-         "13/12/2023",
          ""
         ]
        },
@@ -73081,14 +73833,6 @@
        },
        {
         "valores": [
-         "Jeymerson Chaves Muniz Freitas",
-         "Graduação",
-         "13/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Júlia Gabriela Leandro da Silva",
          "Especialização",
          "17/05/2023",
@@ -73097,17 +73841,17 @@
        },
        {
         "valores": [
-         "Juliana Margarida Alves de Aguiar",
+         "Julia Mehl Kulik",
          "Graduação",
-         "17/05/2023",
+         "03/12/2026",
          ""
         ]
        },
        {
         "valores": [
-         "Maiara Pereira dos Santos",
+         "Karoline Maria da Silva",
          "Graduação",
-         "11/09/2025",
+         "03/12/2026",
          ""
         ]
        },
@@ -73124,14 +73868,6 @@
          "Nataly Lins Sodré",
          "Doutorado",
          "07/04/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Rafaela Batista Vieira Fernandes",
-         "Especialização",
-         "17/05/2023",
          ""
         ]
        },
@@ -73755,20 +74491,20 @@
         "valores": [
          "Especialização",
          "0",
-         "2",
+         "1",
          "1",
          "0",
-         "3"
+         "2"
         ]
        },
        {
         "valores": [
          "Graduação",
          "0",
-         "4",
+         "2",
          "0",
          "0",
-         "4"
+         "2"
         ]
        },
        {
@@ -73785,27 +74521,6 @@
      }
     ],
     "texto": ""
-   },
-   {
-    "secao": "Equipamentos e Softwares Relevantes",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Equipamentos",
-       "Ações"
-      ],
-      "linhas": []
-     },
-     {
-      "cabecalho": [
-       "Softwares",
-       "Ações"
-      ],
-      "linhas": []
-     }
-    ],
-    "texto": "O grupo de pesquisa possui equipamentos de P&D próprios e que não fazem parte de laboratório/infraestrutura de pesquisa da instituição, com valor superior a R$100 mil? Não O grupo de pesquisa possui softwares utilizados nas atividades de P&D? Não"
    }
   ],
   "id": "0784006035000744",
@@ -76643,7 +77358,7 @@
        {
         "valores": [
          "Lara Alcântara Sampaio Dias",
-         "Graduação",
+         "Especialização",
          "08/07/2022",
          ""
         ]
@@ -77363,10 +78078,10 @@
         "valores": [
          "Especialização",
          "0",
-         "3",
+         "4",
          "0",
          "0",
-         "3"
+         "4"
         ]
        },
        {
@@ -77383,10 +78098,10 @@
         "valores": [
          "Graduação",
          "0",
-         "45",
+         "44",
          "0",
          "0",
-         "45"
+         "44"
         ]
        },
        {
@@ -78793,10 +79508,10 @@
         "valores": [
          "Mestrado",
          "1",
-         "5",
+         "4",
          "1",
          "0",
-         "7"
+         "6"
         ]
        },
        {
@@ -78833,10 +79548,10 @@
         "valores": [
          "Outros",
          "0",
-         "12",
+         "13",
          "0",
          "0",
-         "12"
+         "13"
         ]
        }
       ]
@@ -82070,8 +82785,8 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2006",
      "Data da Situação": "02/06/2015 09:33",
-     "Data do último envio": "25/05/2026 14:29",
-     "Líder(es) do grupo": "Isabel Cristina Ramos Vieira Santos; Marília Perrelli Valença",
+     "Data do último envio": "10/12/2026 16:43",
+     "Líder(es) do grupo": "Isabel Cristina Ramos Vieira Santos; Jabiael Carneiro da Silva Filho",
      "Área predominante": "Ciências da Saúde; Enfermagem",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
      "Unidade": "Faculdade de Enfermagem Nossa Senhora das Graças"
@@ -82137,7 +82852,7 @@
        {
         "valores": [
          "Enfermagem em Estomaterapia",
-         "28",
+         "31",
          "5",
          ""
         ]
@@ -82251,6 +82966,14 @@
        },
        {
         "valores": [
+         "Ana Carolina de Lemos Soares Patriota",
+         "Mestrado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Ana Carolyna Batista dos Santos",
          "Graduação",
          "07/11/2025",
@@ -82275,7 +82998,7 @@
        },
        {
         "valores": [
-         "Angela Roberta Lessa de Andrade",
+         "Ângela Roberta Lessa de Andrade",
          "Doutorado",
          "23/07/2018",
          ""
@@ -82468,7 +83191,7 @@
        {
         "valores": [
          "Natália Almeida Rodrigues",
-         "Especialização",
+         "Graduação",
          "01/03/2023",
          ""
         ]
@@ -82486,6 +83209,14 @@
          "Nauã Rodrigues de Souza",
          "Mestrado",
          "01/11/2016",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Raquel da Silva Cavalcante",
+         "Mestrado",
+         "10/12/2026",
          ""
         ]
        },
@@ -82524,7 +83255,7 @@
        {
         "valores": [
          "Thaís Roberta da Silva",
-         "Graduação",
+         "Doutorado",
          "18/11/2025",
          ""
         ]
@@ -83289,30 +84020,30 @@
         "valores": [
          "Doutorado",
          "5",
-         "1",
+         "2",
          "0",
          "0",
-         "6"
+         "7"
         ]
        },
        {
         "valores": [
          "Mestrado",
          "0",
-         "2",
+         "1",
          "0",
          "0",
-         "2"
+         "1"
         ]
        },
        {
         "valores": [
          "Especialização",
          "0",
-         "3",
+         "2",
          "0",
          "0",
-         "3"
+         "2"
         ]
        },
        {
@@ -83329,10 +84060,10 @@
         "valores": [
          "Outros",
          "0",
-         "21",
+         "24",
          "0",
          "0",
-         "21"
+         "24"
         ]
        }
       ]
@@ -84096,7 +84827,7 @@
        {
         "valores": [
          "Luis Henrique Veiga Farias de Lira",
-         "Especialização",
+         "Mestrado Profissional",
          "02/06/2016",
          ""
         ]
@@ -84733,21 +85464,21 @@
        {
         "valores": [
          "Mestrado Profissional",
-         "5",
+         "6",
          "5",
          "1",
          "0",
-         "11"
+         "12"
         ]
        },
        {
         "valores": [
          "Especialização",
-         "1",
+         "0",
          "0",
          "1",
          "0",
-         "2"
+         "1"
         ]
        },
        {
@@ -87472,20 +88203,20 @@
         "valores": [
          "Especialização - Residência médica",
          "0",
-         "2",
+         "1",
          "0",
          "0",
-         "2"
+         "1"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "6",
+         "7",
          "0",
          "0",
-         "6"
+         "7"
         ]
        }
       ]
@@ -88857,7 +89588,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2021",
      "Data da Situação": "21/12/2022 09:25",
-     "Data do último envio": "24/08/2026 16:56",
+     "Data do último envio": "11/12/2026 09:58",
      "Líder(es) do grupo": "Edivaldo Xavier da Silva Júnior; Thereza Christina da Cunha Lima Gama",
      "Área predominante": "Ciências da Saúde; Saúde Coletiva",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -88916,16 +89647,16 @@
        {
         "valores": [
          "I. Prevenção, promoção, vigilância da saúde e saúde única",
-         "12",
-         "3",
+         "18",
+         "5",
          ""
         ]
        },
        {
         "valores": [
          "II. Educação, Arte, Cultura e Sociedade;",
-         "11",
-         "3",
+         "12",
+         "4",
          ""
         ]
        },
@@ -88954,6 +89685,22 @@
        "Ações"
       ],
       "linhas": [
+       {
+        "valores": [
+         "Águida Souza Buriti",
+         "Graduação",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Claudiana da Silva",
+         "Especialização",
+         "10/12/2026",
+         ""
+        ]
+       },
        {
         "valores": [
          "Edivaldo Xavier da Silva Júnior",
@@ -89014,9 +89761,25 @@
       "linhas": [
        {
         "valores": [
+         "Ana Carolina Ramos Farias",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Andressa Maria Passos de Sousa",
          "Graduação",
          "12/02/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Anna Beatriz Da Cunha Lima Gama",
+         "Graduação",
+         "11/12/2026",
          ""
         ]
        },
@@ -89102,6 +89865,22 @@
        },
        {
         "valores": [
+         "Jean Augusto Conceição de Sousa",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "João Luiz Martins da Silva",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "José Renan da Silva",
          "Graduação",
          "23/02/2026",
@@ -89134,6 +89913,14 @@
        },
        {
         "valores": [
+         "Lara Vitória Santos de Almeida",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Lucas Daniel Cavalcante dos Santos",
          "Graduação",
          "12/02/2026",
@@ -89145,6 +89932,14 @@
          "Lucas Reis Velho",
          "Mestrado",
          "04/02/2024",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Maria Ellys Rodrigues do Nascimento",
+         "Graduação",
+         "09/12/2026",
          ""
         ]
        },
@@ -89578,31 +90373,31 @@
        {
         "valores": [
          "Especialização",
-         "0",
          "1",
          "1",
+         "1",
          "0",
-         "2"
+         "3"
         ]
        },
        {
         "valores": [
          "Graduação",
+         "1",
+         "21",
          "0",
-         "16",
          "0",
-         "0",
-         "16"
+         "22"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "5",
+         "6",
          "0",
          "0",
-         "5"
+         "6"
         ]
        }
       ]
@@ -90540,20 +91335,20 @@
         "valores": [
          "Graduação",
          "0",
-         "8",
+         "7",
          "0",
          "0",
-         "8"
+         "7"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "13",
+         "14",
          "0",
          "0",
-         "13"
+         "14"
         ]
        }
       ]
@@ -91673,7 +92468,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2016",
      "Data da Situação": "25/04/2016 21:15",
-     "Data do último envio": "09/06/2026 09:25",
+     "Data do último envio": "04/12/2026 20:55",
      "Líder(es) do grupo": "Marilene Rosa dos Santos",
      "Área predominante": "Ciências Exatas e da Terra; Matemática",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -91695,7 +92490,7 @@
      "Caixa Postal": "",
      "Latitude": "0.0",
      "Longitude": "0.0",
-     "Telefone": "(81) 99991-6057",
+     "Telefone": "(81) 98806-7289",
      "Fax": "()",
      "Contato do grupo": "marilene.rsantos@upe.br",
      "Website": ""
@@ -91732,7 +92527,7 @@
        {
         "valores": [
          "Recursos e Processos Tecnológicos em Didática da Matemática",
-         "3",
+         "2",
          "3",
          ""
         ]
@@ -91740,7 +92535,7 @@
        {
         "valores": [
          "Análise dos processos de ensino e de aprendizagem na perspectiva da Didática da Matemática",
-         "9",
+         "10",
          "6",
          ""
         ]
@@ -91748,7 +92543,7 @@
        {
         "valores": [
          "FORMAÇÃO DE PROFESSORES QUE ENSINAM MATEMÁTICA NA PERSPECTIVA DA DIDÁTICA DA MATEMÁTICA",
-         "5",
+         "4",
          "4",
          ""
         ]
@@ -91846,14 +92641,6 @@
       "linhas": [
        {
         "valores": [
-         "Almir de Lima Serpa",
-         "Doutorado",
-         "24/09/2021",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Almir Pereira de Moura",
          "Doutorado",
          "22/03/2021",
@@ -91862,17 +92649,9 @@
        },
        {
         "valores": [
-         "Bárbara Joana Vieira de Melo",
+         "Érica Tavares dos santos",
          "Graduação",
-         "12/05/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Emanuel Fernando Fernandes",
-         "Graduação",
-         "12/05/2026",
+         "04/12/2026",
          ""
         ]
        },
@@ -91894,9 +92673,9 @@
        },
        {
         "valores": [
-         "José Diego Martins da Silva",
-         "Mestrado",
-         "18/03/2024",
+         "José de Moraes Andrade Neto",
+         "Graduação",
+         "04/12/2026",
          ""
         ]
        },
@@ -91926,17 +92705,33 @@
        },
        {
         "valores": [
-         "Marília Fernanda de Paula Nascimento",
+         "Maria Clara Alves de Moura",
          "Graduação",
-         "12/05/2026",
+         "04/12/2026",
          ""
         ]
        },
        {
         "valores": [
-         "Rivaldo Da silva santos",
+         "Maria Ellen Pereira da Silva Américo",
+         "Ensino Médio (2o grau)",
+         "04/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Maria Gabrielly de França Nunes",
          "Graduação",
-         "26/07/2023",
+         "04/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Maria Vitória De Melo Leite",
+         "Ensino Médio (2o grau)",
+         "04/12/2026",
          ""
         ]
        },
@@ -91969,14 +92764,6 @@
          "Wellisson Soares Barbosa",
          "Mestrado",
          "18/03/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Wesley Igor Rodrigues da Silva",
-         "Graduação",
-         "12/05/2026",
          ""
         ]
        }
@@ -92150,6 +92937,13 @@
        },
        {
         "valores": [
+         "Almir de Lima Serpa",
+         "De 24/09/2021 a 21/01/2022",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Amanda De Moura Santos",
          "De 07/10/2020 a 11/02/2023",
          ""
@@ -92180,6 +92974,13 @@
         "valores": [
          "Arthur Lucas Guilhermino da Silva",
          "De 11/08/2020 a 21/01/2022",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Bárbara Joana Vieira de Melo",
+         "De 12/05/2026 a 04/12/2026",
          ""
         ]
        },
@@ -92299,6 +93100,13 @@
         "valores": [
          "Elizangela Brito Xavier da Conceição",
          "De 01/04/2021 a 27/12/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Emanuel Fernando Fernandes",
+         "De 12/05/2026 a 04/12/2026",
          ""
         ]
        },
@@ -92500,6 +93308,13 @@
        },
        {
         "valores": [
+         "José Diego Martins da Silva",
+         "De 18/03/2024 a 04/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "José Edenilson da Silva Vilela",
          "De 15/09/2024 a 08/12/2025",
          ""
@@ -92675,6 +93490,13 @@
        },
        {
         "valores": [
+         "Marília Fernanda de Paula Nascimento",
+         "De 12/05/2026 a 04/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Marlisson Jacinto Cintra Alves",
          "De 18/06/2021 a 11/02/2023",
          ""
@@ -92754,6 +93576,13 @@
         "valores": [
          "Regivan de Lima Nogueira",
          "De 17/04/2018 a 15/08/2019",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Rivaldo Da silva santos",
+         "De 26/07/2023 a 04/12/2026",
          ""
         ]
        },
@@ -92864,6 +93693,13 @@
        },
        {
         "valores": [
+         "Wesley Igor Rodrigues da Silva",
+         "De 12/05/2026 a 04/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Wesley Lucas Correia de Araújo",
          "De 25/05/2018 a 21/01/2022",
          ""
@@ -92962,20 +93798,30 @@
         "valores": [
          "Graduação",
          "0",
-         "3",
+         "4",
          "0",
          "0",
-         "3"
+         "4"
+        ]
+       },
+       {
+        "valores": [
+         "Ensino Médio (2o grau)",
+         "0",
+         "2",
+         "0",
+         "0",
+         "2"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "6",
+         "2",
          "0",
          "0",
-         "6"
+         "2"
         ]
        }
       ]
@@ -94865,10 +95711,10 @@
         "valores": [
          "Especialização",
          "1",
-         "3",
+         "2",
          "0",
          "0",
-         "4"
+         "3"
         ]
        },
        {
@@ -94885,10 +95731,10 @@
         "valores": [
          "Outros",
          "0",
-         "4",
+         "5",
          "0",
          "0",
-         "4"
+         "5"
         ]
        }
       ]
@@ -97893,7 +98739,7 @@
        {
         "valores": [
          "Lucas Rodrigues dos Santos",
-         "Graduação",
+         "Especialização",
          "03/10/2025",
          ""
         ]
@@ -98197,40 +99043,40 @@
         "valores": [
          "Mestrado",
          "0",
-         "16",
+         "15",
          "0",
          "0",
-         "16"
+         "15"
         ]
        },
        {
         "valores": [
          "Especialização",
          "0",
-         "1",
+         "2",
          "0",
          "0",
-         "1"
+         "2"
         ]
        },
        {
         "valores": [
          "Graduação",
          "0",
-         "3",
+         "2",
          "1",
          "0",
-         "4"
+         "3"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "1",
+         "2",
          "0",
          "0",
-         "1"
+         "2"
         ]
        }
       ]
@@ -99170,7 +100016,7 @@
        {
         "valores": [
          "Gabriele Gomes Pereira",
-         "Especialização",
+         "Mestrado",
          "25/03/2025",
          ""
         ]
@@ -99530,20 +100376,20 @@
         "valores": [
          "Mestrado",
          "0",
-         "10",
+         "11",
          "0",
          "0",
-         "10"
+         "11"
         ]
        },
        {
         "valores": [
          "Especialização",
          "0",
-         "1",
+         "0",
          "1",
          "0",
-         "2"
+         "1"
         ]
        },
        {
@@ -102864,7 +103710,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2025",
      "Data da Situação": "21/09/2026 08:53",
-     "Data do último envio": "21/09/2026 10:10",
+     "Data do último envio": "07/12/2026 13:44",
      "Líder(es) do grupo": "Waldemar Brandão Neto; Ana Virginia Rodrigues Veríssimo",
      "Área predominante": "Ciências da Saúde; Enfermagem",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -102886,7 +103732,7 @@
      "Caixa Postal": "",
      "Latitude": "0.0",
      "Longitude": "0.0",
-     "Telefone": "(81) 3183-3606",
+     "Telefone": "(81) 3183-3621",
      "Fax": "()",
      "Contato do grupo": "waldemar.neto@upe.br",
      "Website": "https://www.fensg.upe.br/"
@@ -102990,7 +103836,7 @@
        },
        {
         "valores": [
-         "Gleicy Karine Nascimento De Araújo-Monteiro",
+         "Gleicy Karine Nascimento De Araújo Monteiro",
          "Doutorado",
          "31/08/2026",
          ""
@@ -107513,10 +108359,10 @@
         "valores": [
          "Mestrado",
          "0",
-         "4",
+         "3",
          "0",
          "0",
-         "4"
+         "3"
         ]
        },
        {
@@ -107553,10 +108399,10 @@
         "valores": [
          "Outros",
          "0",
-         "7",
+         "8",
          "0",
          "0",
-         "7"
+         "8"
         ]
        }
       ]
@@ -108112,7 +108958,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2020",
      "Data da Situação": "18/03/2020 18:11",
-     "Data do último envio": "09/06/2026 10:53",
+     "Data do último envio": "26/11/2026 11:16",
      "Líder(es) do grupo": "Thiago Coelho de Aguiar Silva; José Francisco da Silva",
      "Área predominante": "Ciências da Saúde; Educação Física",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -108165,7 +109011,7 @@
        {
         "valores": [
          "Atividade física, exercício físico e envelhecimento",
-         "0",
+         "1",
          "9",
          ""
         ]
@@ -108284,7 +109130,16 @@
        "Data inclusão",
        "Ações"
       ],
-      "linhas": []
+      "linhas": [
+       {
+        "valores": [
+         "Maria Alice de Albuquerque Rodrigues",
+         "Graduação",
+         "26/11/2026",
+         ""
+        ]
+       }
+      ]
      },
      {
       "cabecalho": [
@@ -108293,16 +109148,7 @@
        "Data inclusão",
        "Ações"
       ],
-      "linhas": [
-       {
-        "valores": [
-         "Viviane Ramos Bandeira",
-         "Especialização",
-         "23/01/2025",
-         ""
-        ]
-       }
-      ]
+      "linhas": []
      },
      {
       "cabecalho": [
@@ -108493,9 +109339,19 @@
          "Especialização",
          "1",
          "0",
+         "0",
+         "0",
+         "1"
+        ]
+       },
+       {
+        "valores": [
+         "Graduação",
+         "0",
          "1",
          "0",
-         "2"
+         "0",
+         "1"
         ]
        }
       ]
@@ -109117,7 +109973,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2014",
      "Data da Situação": "02/07/2015 10:56",
-     "Data do último envio": "07/07/2026 10:11",
+     "Data do último envio": "26/11/2026 08:04",
      "Líder(es) do grupo": "Carlos Augusto Mulatinho de Queiroz Pedroso; Vera Lucia Samico Rocha",
      "Área predominante": "Ciências da Saúde; Educação Física",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -110716,9 +111572,25 @@
       "linhas": [
        {
         "valores": [
+         "Carlos Eduardo Andrade Santos",
+         "Ensino Médio (2o grau)",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Cristianne Roberta Machado Cavalcante Tomasi",
+         "Mestrado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Etiene de Andrade Bezerra",
          "Graduação",
-         "17/06/2025",
+         "30/11/2026",
          ""
         ]
        },
@@ -110726,7 +111598,7 @@
         "valores": [
          "João Victor Braz Mariz",
          "Especialização",
-         "17/06/2025",
+         "30/11/2026",
          ""
         ]
        },
@@ -110734,7 +111606,7 @@
         "valores": [
          "Lailah Maria Luiza Gonzaga Cavalcanti",
          "Extensão universitária",
-         "17/06/2025",
+         "30/11/2026",
          ""
         ]
        },
@@ -110742,7 +111614,7 @@
         "valores": [
          "Larissa Manuelle Marciano Francisco",
          "Graduação",
-         "17/06/2025",
+         "30/11/2026",
          ""
         ]
        },
@@ -110750,7 +111622,7 @@
         "valores": [
          "Laura Cavalcanti dos Santos",
          "Graduação",
-         "17/06/2025",
+         "30/11/2026",
          ""
         ]
        }
@@ -111227,9 +112099,9 @@
          "Mestrado",
          "1",
          "4",
+         "1",
          "0",
-         "0",
-         "5"
+         "6"
         ]
        },
        {
@@ -111260,6 +112132,16 @@
          "3",
          "0",
          "12"
+        ]
+       },
+       {
+        "valores": [
+         "Ensino Médio (2o grau)",
+         "0",
+         "0",
+         "1",
+         "0",
+         "1"
         ]
        },
        {
@@ -111308,13 +112190,13 @@
        },
        {
         "valores": [
-         "QualityMetric Health Outcomes Scoring",
+         "SPHINX",
          ""
         ]
        },
        {
         "valores": [
-         "SPHINX",
+         "QualityMetric Health Outcomes Scoring",
          ""
         ]
        }
@@ -112157,540 +113039,6 @@
   "id": "9868862670096078",
   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9868862670096078",
   "nome_busca": "Grupo de Pesquisa em Estudos Geográficos do Nordeste Brasileiro - GEONEB"
- },
- {
-  "titulo": "Grupo de pesquisa em Estudos sobre Representações, Alteridades e Subjetividades (GPERAS)",
-  "secoes": [
-   {
-    "secao": "Identificação",
-    "campos": {
-     "Situação do grupo": "Certificado",
-     "Ano de formação": "2023",
-     "Data da Situação": "30/01/2024 10:16",
-     "Data do último envio": "15/05/2026 17:59",
-     "Líder(es) do grupo": "Rafaella Cristina Alves Teotônio; Theresa Katarina Souza e Silva Bachmann",
-     "Área predominante": "Lingüística, Letras e Artes; Letras",
-     "Instituição do grupo": "Universidade de Pernambuco - UPE",
-     "Unidade": "Campus Mata Norte"
-    },
-    "tabelas": [],
-    "texto": ""
-   },
-   {
-    "secao": "Endereço / Contato",
-    "campos": {
-     "Logradouro": "Nazaré Mata",
-     "Número": "s/n",
-     "Complemento": "",
-     "Bairro": "Nazaré da Mata",
-     "UF": "PE",
-     "Localidade": "Nazaré da Mata",
-     "CEP": "55800000",
-     "Caixa Postal": "",
-     "Latitude": "0.0",
-     "Longitude": "0.0",
-     "Telefone": "(81) 99880-0771",
-     "Fax": "()",
-     "Contato do grupo": "rafaella.cristina@upe.br",
-     "Website": "https://www.instagram.com/eras.upe/"
-    },
-    "tabelas": [],
-    "texto": "Endereço Localização geográfica Contato do grupo"
-   },
-   {
-    "secao": "Repercussões",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Rede de pesquisa",
-       "Website/Blog"
-      ],
-      "linhas": []
-     }
-    ],
-    "texto": "Repercussões dos trabalhos do grupo O GPERAS, também conhecido como ERAS, é um grupo de pesquisa vinculado à Universidade de Pernambuco. O grupo tem como escopo a investigação acerca das literaturas de diversos países, a partir das críticas decolonial e pós-colonial, além das perspectivas das teorias feministas e de gênero. A produção bibliográfica dos integrantes do GPERAS pode ser encontrada em Revistas acadêmicas A e B, como os periódicos Nau Literária, Via Atlântica, Abril, Fórum de Identidades, Investigações, Itinerários, dentre outros. Além disso, temos um livro organizado pela editora do IFS, intitulado, O lugar do Outro: representações da alteridade na Literatura: https://ifs.edu.br/images/EDIFS/ebooks/2021/O_Lugar_do_Outro.pdf No ano de 2024 foi publicado o livro Valter Hugo Mãe: filho de mil homens e mil mulheres de autoria da líder do grupo a Profa. Dra. Rafaella Teotônio. Outra publicação é o dossiê Por que escrevem as mulheres? Organizado pelo grupo e disponível na revista Fórum de Identidades. Participação em redes de pesquisa"
-   },
-   {
-    "secao": "Linhas de pesquisa",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Nome da linha de pesquisa",
-       "Quantidade de Estudantes",
-       "Quantidade de Pesquisadores",
-       "Ações"
-      ],
-      "linhas": [
-       {
-        "valores": [
-         "Escritas de si, gênero e subalternidades",
-         "11",
-         "4",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Memória, História, Espaço e (De)Colonialidades",
-         "14",
-         "5",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Tradução: teoria, técnica e práticas culturais",
-         "2",
-         "3",
-         ""
-        ]
-       }
-      ]
-     }
-    ],
-    "texto": ""
-   },
-   {
-    "secao": "Recursos humanos",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Pesquisadores",
-       "Titulação máxima",
-       "Data inclusão",
-       "Ações"
-      ],
-      "linhas": [
-       {
-        "valores": [
-         "Alexandre Furtado de Albuquerque Correa",
-         "Doutorado",
-         "22/04/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Frederico José Machado da Silva",
-         "Doutorado",
-         "09/12/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Haissa de Farias Vitoriano Pereira",
-         "Mestrado",
-         "03/06/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Jocelaine Oliveira dos Santos",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Lilian Barbosa",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Rafaella Cristina Alves Teotônio",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Ricardo César Almeda Ferreira",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Theresa Katarina Souza e Silva Bachmann",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Tiago Barbosa da Silva",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       }
-      ]
-     },
-     {
-      "cabecalho": [
-       "Estudantes",
-       "Nível de Treinamento",
-       "Data inclusão",
-       "Ações"
-      ],
-      "linhas": [
-       {
-        "valores": [
-         "Ambrose Luna Ferreira de Carvalho",
-         "Graduação",
-         "12/09/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Débora Vitória Pereira dos Santos",
-         "Graduação",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Edmilly dos Santos Prado",
-         "Graduação",
-         "09/12/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Ellen Karollyne Tavares da Silva",
-         "Mestrado Profissional",
-         "28/11/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Erandi Vicente da Silva Junior",
-         "Graduação",
-         "12/09/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Fernanda Yara da Silva",
-         "Graduação",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Flávio Rodrigues de Oliveira Cabral Júnior",
-         "Graduação",
-         "12/09/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Ingrid Bezerra Banholzer",
-         "Graduação",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Jair Vieira de Andrade Junior",
-         "Mestrado Profissional",
-         "28/11/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Jeieli Vitória de Lima Santana",
-         "Graduação",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "João Pedro da Cunha de Almeida",
-         "Doutorado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Juliana Virgínia Barbosa da Silva",
-         "Mestrado",
-         "12/09/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Jussara da Silveira Fidelis Querino",
-         "Mestrado",
-         "15/05/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Kauanny Maravilha da Silva",
-         "Graduação",
-         "28/11/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Monique Vitória Santos Rodrigues",
-         "Mestrado",
-         "15/05/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Naamã de Araujo Andrade",
-         "Graduação",
-         "12/09/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Rani Maria Berthoulini Figueira",
-         "Graduação",
-         "28/11/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Rebeca Rayane de Albuquerque Silva",
-         "Graduação",
-         "28/11/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Ruben Claudionor dos Santos",
-         "Mestrado",
-         "18/12/2023",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Urania Alves da Fonseca",
-         "Mestrado Profissional",
-         "28/11/2025",
-         ""
-        ]
-       }
-      ]
-     },
-     {
-      "cabecalho": [
-       "Técnicos",
-       "Formação acadêmica",
-       "Data inclusão",
-       "Ações"
-      ],
-      "linhas": []
-     },
-     {
-      "cabecalho": [
-       "Colaboradores estrangeiros",
-       "País",
-       "Data inclusão",
-       "Ações"
-      ],
-      "linhas": []
-     },
-     {
-      "cabecalho": [
-       "Pesquisadores",
-       "Período de participação no grupo",
-       "Ações"
-      ],
-      "linhas": [
-       {
-        "valores": [
-         "João Pedro da Cunha de Almeida",
-         "De 18/12/2023 a 23/01/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Juliana Virgínia Barbosa da Silva",
-         "De 12/09/2024 a 23/01/2025",
-         ""
-        ]
-       }
-      ]
-     },
-     {
-      "cabecalho": [
-       "Estudantes",
-       "Período de participação no grupo",
-       "Ações"
-      ],
-      "linhas": [
-       {
-        "valores": [
-         "João Pedro da Cunha de Almeida",
-         "De 18/12/2023 a 23/01/2025",
-         ""
-        ]
-       }
-      ]
-     }
-    ],
-    "texto": "Egressos"
-   },
-   {
-    "secao": "Instituições parceiras relatadas pelo grupo",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Nome da Instituição Parceira",
-       "Sigla",
-       "UF",
-       "Ações"
-      ],
-      "linhas": []
-     }
-    ],
-    "texto": ""
-   },
-   {
-    "secao": "INCTs parceiras relatadas pelo grupo",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Nome da INCT Parceira"
-      ],
-      "linhas": []
-     }
-    ],
-    "texto": ""
-   },
-   {
-    "secao": "Indicadores de recursos humanos do grupo",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Formação acadêmica",
-       "Pesquisadores",
-       "Estudantes",
-       "Técnicos",
-       "Colaboradores estrangeiros",
-       "Total"
-      ],
-      "linhas": [
-       {
-        "valores": [
-         "Doutorado",
-         "8",
-         "1",
-         "0",
-         "0",
-         "9"
-        ]
-       },
-       {
-        "valores": [
-         "Mestrado",
-         "1",
-         "3",
-         "0",
-         "0",
-         "4"
-        ]
-       },
-       {
-        "valores": [
-         "Mestrado Profissional",
-         "0",
-         "3",
-         "0",
-         "0",
-         "3"
-        ]
-       },
-       {
-        "valores": [
-         "Graduação",
-         "0",
-         "8",
-         "0",
-         "0",
-         "8"
-        ]
-       },
-       {
-        "valores": [
-         "Outros",
-         "0",
-         "5",
-         "0",
-         "0",
-         "5"
-        ]
-       }
-      ]
-     }
-    ],
-    "texto": ""
-   },
-   {
-    "secao": "Equipamentos e Softwares Relevantes",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Equipamentos",
-       "Ações"
-      ],
-      "linhas": []
-     },
-     {
-      "cabecalho": [
-       "Softwares",
-       "Ações"
-      ],
-      "linhas": []
-     }
-    ],
-    "texto": "O grupo de pesquisa possui equipamentos de P&D próprios e que não fazem parte de laboratório/infraestrutura de pesquisa da instituição, com valor superior a R$100 mil? Não O grupo de pesquisa possui softwares utilizados nas atividades de P&D? Não"
-   }
-  ],
-  "id": "4922670880617141",
-  "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4922670880617141",
-  "nome_busca": "Grupo de pesquisa em Estudos sobre Representações, Alteridades e Subjetividades (GPERAS)"
  },
  {
   "titulo": "Grupo de Pesquisa em Etnobiologia, Ecologia e Conservação",
@@ -113612,10 +113960,10 @@
         "valores": [
          "Doutorado",
          "6",
-         "10",
+         "9",
          "0",
          "0",
-         "16"
+         "15"
         ]
        },
        {
@@ -113642,10 +113990,10 @@
         "valores": [
          "Outros",
          "0",
-         "9",
+         "10",
          "0",
          "0",
-         "9"
+         "10"
         ]
        }
       ]
@@ -115805,14 +116153,6 @@
        },
        {
         "valores": [
-         "Adriano Brilhante Kury",
-         "Doutorado",
-         "22/08/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Amazonas Chagas Junior",
          "Doutorado",
          "22/08/2026",
@@ -116035,11 +116375,11 @@
        {
         "valores": [
          "Doutorado",
-         "7",
+         "6",
          "0",
          "0",
          "0",
-         "7"
+         "6"
         ]
        },
        {
@@ -119042,10 +119382,10 @@
         "valores": [
          "Doutorado",
          "2",
-         "3",
+         "2",
          "0",
          "1",
-         "6"
+         "5"
         ]
        },
        {
@@ -119082,10 +119422,10 @@
         "valores": [
          "Outros",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
+         "3"
         ]
        }
       ]
@@ -122178,7 +122518,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2025",
      "Data da Situação": "17/06/2025 09:58",
-     "Data do último envio": "16/09/2026 17:26",
+     "Data do último envio": "07/12/2026 08:11",
      "Líder(es) do grupo": "Cristian Javier Lopez; Isolda Alexandrina Silva Beserra Lacerda",
      "Área predominante": "Lingüística, Letras e Artes; Letras",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -122239,7 +122579,7 @@
        {
         "valores": [
          "Língua e Literatura: processos de ensino-aprendizagem na América Latina.",
-         "4",
+         "5",
          "6",
          ""
         ]
@@ -122367,6 +122707,14 @@
        "Ações"
       ],
       "linhas": [
+       {
+        "valores": [
+         "Antônia Yasmim Barbosa Guimarães",
+         "Graduação",
+         "07/12/2026",
+         ""
+        ]
+       },
        {
         "valores": [
          "Bruno da Silva Conceição",
@@ -122597,10 +122945,10 @@
         "valores": [
          "Graduação",
          "0",
-         "7",
+         "8",
          "0",
          "0",
-         "7"
+         "8"
         ]
        },
        {
@@ -123359,7 +123707,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2026",
      "Data da Situação": "08/07/2026 15:54",
-     "Data do último envio": "22/11/2026 09:18",
+     "Data do último envio": "10/12/2026 13:01",
      "Líder(es) do grupo": "Edivaldo Xavier da Silva Júnior",
      "Área predominante": "Ciências Biológicas; Morfologia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -123418,8 +123766,8 @@
        {
         "valores": [
          "Anatomia Humana Aplicada ao Ensino e à Saúde",
+         "15",
          "10",
-         "8",
          ""
         ]
        },
@@ -123435,15 +123783,15 @@
         "valores": [
          "Patologia Experimental e Morfologia Tecidual",
          "2",
-         "1",
+         "2",
          ""
         ]
        },
        {
         "valores": [
          "Ética, Bioética e Doação Corporal para Ensino e Pesquisa",
-         "5",
-         "6",
+         "7",
+         "8",
          ""
         ]
        }
@@ -123477,6 +123825,14 @@
          "Auxiliadora Renê de Melo Amaral",
          "Doutorado",
          "24/05/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Cristiano da Rosa",
+         "Doutorado",
+         "28/11/2026",
          ""
         ]
        },
@@ -123567,6 +123923,14 @@
          "24/05/2026",
          ""
         ]
+       },
+       {
+        "valores": [
+         "Thiago Luiz de Almeida Silva",
+         "Mestrado",
+         "10/12/2026",
+         ""
+        ]
        }
       ]
      },
@@ -123583,6 +123947,14 @@
          "Ana Clara da Costa Araújo",
          "Graduação",
          "07/08/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Augusto Hideki Pereira Iamamoto",
+         "Graduação",
+         "25/11/2026",
          ""
         ]
        },
@@ -123660,9 +124032,25 @@
        },
        {
         "valores": [
+         "Livia Borges Vieira lima",
+         "Graduação",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Ludmila De Oliveira Moura",
          "Graduação",
          "25/05/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Maria Eduarda Cassimiro Araújo",
+         "Graduação",
+         "10/12/2026",
          ""
         ]
        },
@@ -123703,6 +124091,22 @@
          "Ricardo Pereira Alves Júnior",
          "Ensino Médio (2o grau)",
          "20/08/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Roberto Teruo Suguihara",
+         "Doutorado",
+         "10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Samuel Leandro Dezena",
+         "Graduação",
+         "25/11/2026",
          ""
         ]
        },
@@ -123789,7 +124193,24 @@
        "UF",
        "Ações"
       ],
-      "linhas": []
+      "linhas": [
+       {
+        "valores": [
+         "Faculdade de Odontologia do Recife",
+         "FOR",
+         "PE",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Faculdade de Odontologia São Leopoldo Mandic",
+         "SLMANDIC",
+         "SP",
+         ""
+        ]
+       }
+      ]
      }
     ],
     "texto": ""
@@ -123824,21 +124245,21 @@
        {
         "valores": [
          "Doutorado",
-         "11",
+         "12",
          "0",
          "0",
          "0",
-         "11"
+         "12"
         ]
        },
        {
         "valores": [
          "Mestrado",
-         "1",
+         "2",
          "0",
          "0",
          "0",
-         "1"
+         "2"
         ]
        },
        {
@@ -123865,10 +124286,10 @@
         "valores": [
          "Graduação",
          "0",
-         "17",
+         "21",
          "0",
          "0",
-         "17"
+         "21"
         ]
        },
        {
@@ -123885,10 +124306,10 @@
         "valores": [
          "Outros",
          "0",
-         "1",
+         "2",
          "0",
          "0",
-         "1"
+         "2"
         ]
        }
       ]
@@ -124265,7 +124686,7 @@
        {
         "valores": [
          "Jeferson Ricardo da silva",
-         "Mestrado",
+         "Doutorado",
          "11/05/2025",
          ""
         ]
@@ -124648,20 +125069,20 @@
         "valores": [
          "Doutorado",
          "14",
-         "6",
+         "7",
          "0",
          "1",
-         "21"
+         "22"
         ]
        },
        {
         "valores": [
          "Mestrado",
          "0",
-         "10",
+         "9",
          "0",
          "0",
-         "10"
+         "9"
         ]
        },
        {
@@ -126792,20 +127213,20 @@
         "valores": [
          "Graduação",
          "0",
-         "26",
+         "25",
          "0",
          "0",
-         "26"
+         "25"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "6",
+         "7",
          "0",
          "0",
-         "6"
+         "7"
         ]
        }
       ]
@@ -129223,6 +129644,381 @@
   "nome_busca": "Grupo de Pesquisa em Qualidade, Avaliação e Inovação em Terapia Nutricional"
  },
  {
+  "titulo": "Grupo de Pesquisa em Química Aplicada",
+  "secoes": [
+   {
+    "secao": "Identificação",
+    "campos": {
+     "Situação do grupo": "Aguardando certificação",
+     "Ano de formação": "2026",
+     "Data da Situação": "07/12/2026 20:04",
+     "Data do último envio": "07/12/2026 20:04",
+     "Líder(es) do grupo": "Michelle Félix de Andrade",
+     "Área predominante": "Ciências Exatas e da Terra; Química",
+     "Instituição do grupo": "Universidade de Pernambuco - UPE",
+     "Unidade": "Campus Benfica"
+    },
+    "tabelas": [],
+    "texto": ""
+   },
+   {
+    "secao": "Endereço / Contato",
+    "campos": {
+     "Logradouro": "Rua Benfica",
+     "Número": "455",
+     "Complemento": "",
+     "Bairro": "Madalena",
+     "UF": "PE",
+     "Localidade": "Recife",
+     "CEP": "50720001",
+     "Caixa Postal": "",
+     "Latitude": "0.0",
+     "Longitude": "0.0",
+     "Telefone": "(81) 98347-6937",
+     "Fax": "()",
+     "Contato do grupo": "michelle.felix@upe.br",
+     "Website": ""
+    },
+    "tabelas": [],
+    "texto": "Endereço Localização geográfica Contato do grupo"
+   },
+   {
+    "secao": "Linhas de pesquisa",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Nome da linha de pesquisa",
+       "Quantidade de Estudantes",
+       "Quantidade de Pesquisadores",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Nano e Micro Materiais Funcionais para Fotônica",
+         "3",
+         "5",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Processos Químicos Sustentáveis e Química Ambiental",
+         "2",
+         "5",
+         ""
+        ]
+       }
+      ]
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "Recursos humanos",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Pesquisadores",
+       "Titulação máxima",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Aleksándros El Áurens Meira de Souza",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Carolina de Araújo Gusmão",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Deivson Cesar Silva Sales",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Diego José Raposo da Silva",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Elaine Cavalcanti Rodrigues Vaz",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jornandes Dias da Silva",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Lêda Cristina da Silva",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Michelle Félix de Andrade",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Renato Barbosa da Silva",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Sergio Peres Ramos da Silva",
+         "Doutorado",
+         "30/11/2026",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "cabecalho": [
+       "Estudantes",
+       "Nível de Treinamento",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Abner Farias",
+         "Graduação",
+         "02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Aline Torres Gomes",
+         "Graduação",
+         "02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Beatriz Silva Vieira de Melo",
+         "Graduação",
+         "02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Isabella Tenório Figueiredo",
+         "Graduação",
+         "07/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ricardo Samuel da Silva Santana",
+         "Graduação",
+         "02/12/2026",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "cabecalho": [
+       "Técnicos",
+       "Formação acadêmica",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Aline Correia de Araújo Bento",
+         "Graduação",
+         "07/12/2026",
+         ""
+        ]
+       }
+      ]
+     },
+     {
+      "cabecalho": [
+       "Colaboradores estrangeiros",
+       "País",
+       "Data inclusão",
+       "Ações"
+      ],
+      "linhas": []
+     },
+     {
+      "cabecalho": [
+       "Pesquisadores",
+       "Período de participação no grupo",
+       "Ações"
+      ],
+      "linhas": []
+     },
+     {
+      "cabecalho": [
+       "Estudantes",
+       "Período de participação no grupo",
+       "Ações"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": "Egressos"
+   },
+   {
+    "secao": "Instituições parceiras relatadas pelo grupo",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Nome da Instituição Parceira",
+       "Sigla",
+       "UF",
+       "Ações"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Universidade Federal de Pernambuco",
+         "UFPE",
+         "PE",
+         ""
+        ]
+       }
+      ]
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "INCTs parceiras relatadas pelo grupo",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Nome da INCT Parceira"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "Indicadores de recursos humanos do grupo",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Formação acadêmica",
+       "Pesquisadores",
+       "Estudantes",
+       "Técnicos",
+       "Colaboradores estrangeiros",
+       "Total"
+      ],
+      "linhas": [
+       {
+        "valores": [
+         "Doutorado",
+         "10",
+         "0",
+         "0",
+         "0",
+         "10"
+        ]
+       },
+       {
+        "valores": [
+         "Graduação",
+         "0",
+         "4",
+         "1",
+         "0",
+         "5"
+        ]
+       },
+       {
+        "valores": [
+         "Outros",
+         "0",
+         "1",
+         "0",
+         "0",
+         "1"
+        ]
+       }
+      ]
+     }
+    ],
+    "texto": ""
+   },
+   {
+    "secao": "Equipamentos e Softwares Relevantes",
+    "campos": {},
+    "tabelas": [
+     {
+      "cabecalho": [
+       "Equipamentos",
+       "Ações"
+      ],
+      "linhas": []
+     },
+     {
+      "cabecalho": [
+       "Softwares",
+       "Ações"
+      ],
+      "linhas": []
+     }
+    ],
+    "texto": "O grupo de pesquisa possui equipamentos de P&D próprios e que não fazem parte de laboratório/infraestrutura de pesquisa da instituição, com valor superior a R$100 mil? Não O grupo de pesquisa possui softwares utilizados nas atividades de P&D? Sim"
+   }
+  ],
+  "id": "8051242048851347",
+  "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8051242048851347",
+  "nome_busca": "Grupo de Pesquisa em Química Aplicada"
+ },
+ {
   "titulo": "Grupo de Pesquisa em Raciocínio Clínico, Processo de Enfermagem e Tecnologias do Cuidado - EVIDARE",
   "secoes": [
    {
@@ -131010,10 +131806,10 @@
         "valores": [
          "Doutorado",
          "10",
-         "10",
+         "9",
          "0",
          "0",
-         "20"
+         "19"
         ]
        },
        {
@@ -131040,10 +131836,10 @@
         "valores": [
          "Outros",
          "0",
-         "5",
+         "6",
          "0",
          "0",
-         "5"
+         "6"
         ]
        }
       ]
@@ -132714,10 +133510,10 @@
         "valores": [
          "Mestrado",
          "0",
-         "5",
+         "4",
          "0",
          "0",
-         "5"
+         "4"
         ]
        },
        {
@@ -132744,10 +133540,10 @@
         "valores": [
          "Outros",
          "0",
-         "4",
+         "5",
          "0",
          "0",
-         "4"
+         "5"
         ]
        }
       ]
@@ -132790,7 +133586,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2014",
      "Data da Situação": "26/02/2014 19:51",
-     "Data do último envio": "21/03/2026 10:17",
+     "Data do último envio": "09/12/2026 10:49",
      "Líder(es) do grupo": "Rogério Fabiano Gonçalves; Maria Emília Ferraz Almeida de Melo",
      "Área predominante": "Ciências da Saúde; Saúde Coletiva",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -132849,7 +133645,7 @@
        {
         "valores": [
          "Educação em Saúde, Promoção, Atenção e Vigilância em Saúde.",
-         "25",
+         "33",
          "8",
          ""
         ]
@@ -132857,7 +133653,7 @@
        {
         "valores": [
          "Políticas, Gestão e Avaliação em Saúde",
-         "4",
+         "6",
          "4",
          ""
         ]
@@ -132865,7 +133661,7 @@
        {
         "valores": [
          "Tecnologias Digitais e Inteligência Artificial em Saúde e Educação",
-         "2",
+         "0",
          "3",
          ""
         ]
@@ -132995,6 +133791,22 @@
        },
        {
         "valores": [
+         "Barbara Kelly Gonçalves Azevêdo",
+         "Mestrado",
+         "02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Camila Alves dos Santos Miranda",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "César Antônio da Silva",
          "Mestrado",
          "25/09/2025",
@@ -133011,25 +133823,9 @@
        },
        {
         "valores": [
-         "Esther Sarah Amorim Nunes",
-         "Graduação",
-         "25/09/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Fabiana Maria Bandeira de Lucena",
          "Mestrado Profissional",
          "29/10/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Fabricia Amelia Ribeiro de Oliveira",
-         "Graduação",
-         "04/03/2025",
          ""
         ]
        },
@@ -133043,9 +133839,9 @@
        },
        {
         "valores": [
-         "Gabriel Augusto Cavalcante Ribeiro",
+         "Gabriel Felipe da Silva Nery",
          "Graduação",
-         "29/10/2025",
+         "09/12/2026",
          ""
         ]
        },
@@ -133075,6 +133871,14 @@
        },
        {
         "valores": [
+         "Gustavo da Silva Marques",
+         "Graduação",
+         "05/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Hélio Ferreira Dias",
          "Mestrado Profissional",
          "04/03/2025",
@@ -133083,9 +133887,9 @@
        },
        {
         "valores": [
-         "Iandra Millena Alves Brito",
+         "Isabela Maria Lustoza Gonçalves",
          "Graduação",
-         "04/03/2025",
+         "02/12/2026",
          ""
         ]
        },
@@ -133094,6 +133898,14 @@
          "Juan Davi Lopes Nogueira",
          "Graduação",
          "09/04/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Kassia Ellen Dias da Silva",
+         "Graduação",
+         "02/12/2026",
          ""
         ]
        },
@@ -133118,14 +133930,6 @@
          "Laudicéia Borges Dias Aquino",
          "Mestrado Profissional",
          "04/03/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Letícia de Souza Silva",
-         "Graduação",
-         "25/09/2025",
          ""
         ]
        },
@@ -133163,6 +133967,22 @@
        },
        {
         "valores": [
+         "Maria Luísa Cirilo Gomes",
+         "Mestrado Profissional",
+         "02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Maria Luiza Araújo Nunes de Barros",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Maria Santoro de Mello",
          "Graduação",
          "09/04/2025",
@@ -133179,6 +133999,14 @@
        },
        {
         "valores": [
+         "Oniluarb Dos Santos Silva",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Paulo Ricardo Bernardino Nascimento",
          "Graduação",
          "29/10/2025",
@@ -133187,9 +134015,33 @@
        },
        {
         "valores": [
+         "Raimundo Nonato Alves de Medeiros",
+         "Mestrado",
+         "02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Reanderson Lucas José da Silva",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Roberta Moraes Sá Lima",
          "Mestrado Profissional",
          "09/09/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Tâmara Mayara Pires Rodrigues",
+         "Especialização",
+         "02/12/2026",
          ""
         ]
        },
@@ -133206,6 +134058,14 @@
          "Valdemir Aquino de Freitas Neto",
          "Graduação",
          "09/04/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Washington de Amorim Silva",
+         "Mestrado Profissional",
+         "02/12/2026",
          ""
         ]
        },
@@ -133703,6 +134563,13 @@
        },
        {
         "valores": [
+         "Esther Sarah Amorim Nunes",
+         "De 25/09/2025 a 02/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Evellyn Denise de Souza Rodrigues",
          "De 27/02/2020 a 07/07/2021",
          ""
@@ -133712,6 +134579,13 @@
         "valores": [
          "Evellyn Denise de Souza Rodrigues",
          "De 12/02/2020 a 13/05/2021",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Fabricia Amelia Ribeiro de Oliveira",
+         "De 04/03/2025 a 02/12/2026",
          ""
         ]
        },
@@ -133745,6 +134619,13 @@
        },
        {
         "valores": [
+         "Gabriel Augusto Cavalcante Ribeiro",
+         "De 29/10/2025 a 05/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Gemima Emanuele Albuquerque Ferreira Alves",
          "De 24/03/2022 a 04/03/2025",
          ""
@@ -133761,6 +134642,13 @@
         "valores": [
          "Hudmilla de Sousa Aragão",
          "De 08/07/2022 a 04/03/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Iandra Millena Alves Brito",
+         "De 04/03/2025 a 02/12/2026",
          ""
         ]
        },
@@ -133978,6 +134866,13 @@
         "valores": [
          "Leonardo Pereira de Lima dos Santos",
          "De 09/09/2023 a 04/03/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Letícia de Souza Silva",
+         "De 25/09/2025 a 02/12/2026",
          ""
         ]
        },
@@ -134487,30 +135382,30 @@
         "valores": [
          "Mestrado Profissional",
          "2",
-         "6",
+         "8",
          "0",
          "0",
-         "8"
+         "10"
         ]
        },
        {
         "valores": [
          "Graduação",
          "0",
-         "16",
+         "19",
          "0",
          "0",
-         "16"
+         "19"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "5",
+         "8",
          "0",
          "0",
-         "5"
+         "8"
         ]
        }
       ]
@@ -135119,7 +136014,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2019",
      "Data da Situação": "19/11/2019 17:27",
-     "Data do último envio": "14/10/2026 15:53",
+     "Data do último envio": "01/12/2026 09:11",
      "Líder(es) do grupo": "Pauliana Valeria Machado Galvao; Polyana Felipe Ferreira da Costa",
      "Área predominante": "Ciências da Saúde; Medicina",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -135202,7 +136097,7 @@
        {
         "valores": [
          "Políticas públicas de saúde",
-         "12",
+         "16",
          "5",
          ""
         ]
@@ -135436,6 +136331,14 @@
        },
        {
         "valores": [
+         "Carolaine Larissa Lira da Silva",
+         "Graduação",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Daphne Galvão de Sousa",
          "Graduação",
          "27/07/2022",
@@ -135468,6 +136371,14 @@
        },
        {
         "valores": [
+         "Ewerton Rikelmy Ribeiro de Carvalho Gomes",
+         "Ensino Fundamental (1o grau)",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Felipe Shoji Ishibashi",
          "Graduação",
          "13/10/2022",
@@ -135479,6 +136390,14 @@
          "Francisco José Ferreira de Asevêdo",
          "Graduação",
          "03/10/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Francisco Pinheiro Feitoza Neto",
+         "Graduação",
+         "01/12/2026",
          ""
         ]
        },
@@ -135583,6 +136502,14 @@
          "Karollyne Menezes da Silva",
          "Graduação",
          "15/06/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Letícia Maria Bezerra Andrade",
+         "Graduação",
+         "01/12/2026",
          ""
         ]
        },
@@ -136565,20 +137492,20 @@
         "valores": [
          "Graduação",
          "0",
-         "32",
+         "34",
          "1",
          "0",
-         "33"
+         "35"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "3",
+         "5",
          "0",
          "0",
-         "3"
+         "5"
         ]
        }
       ]
@@ -138912,20 +139839,20 @@
         "valores": [
          "Graduação",
          "0",
-         "8",
+         "7",
          "0",
          "0",
-         "8"
+         "7"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
+         "3"
         ]
        }
       ]
@@ -141681,8 +142608,8 @@
     "campos": {
      "Situação do grupo": "Aguardando certificação",
      "Ano de formação": "2025",
-     "Data da Situação": "11/11/2026 21:05",
-     "Data do último envio": "11/11/2026 21:05",
+     "Data da Situação": "01/12/2026 17:00",
+     "Data do último envio": "01/12/2026 17:00",
      "Líder(es) do grupo": "Felipe Cazeiro da Silva",
      "Área predominante": "Ciências Humanas; Psicologia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -141749,7 +142676,7 @@
        {
         "valores": [
          "Processos saúde-doença, territorialidades, direitos humanos e estigmas",
-         "5",
+         "7",
          "2",
          ""
         ]
@@ -141847,6 +142774,14 @@
        },
        {
         "valores": [
+         "Everton Anthony Paes Pereira Silva",
+         "Especialização",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Everton Cordeiro de Amorim",
          "Mestrado",
          "10/11/2026",
@@ -141874,6 +142809,14 @@
          "Lívia Camêlo de Albuquerque Silva",
          "Graduação",
          "10/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Lucas Lourenço Leite",
+         "Especialização",
+         "01/12/2026",
          ""
         ]
        },
@@ -142030,6 +142973,16 @@
        },
        {
         "valores": [
+         "Especialização",
+         "0",
+         "1",
+         "0",
+         "0",
+         "1"
+        ]
+       },
+       {
+        "valores": [
          "Graduação",
          "0",
          "6",
@@ -142042,10 +142995,10 @@
         "valores": [
          "Outros",
          "0",
-         "3",
+         "4",
          "0",
          "0",
-         "3"
+         "4"
         ]
        }
       ]
@@ -142088,7 +143041,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2025",
      "Data da Situação": "29/07/2025 10:26",
-     "Data do último envio": "08/10/2026 18:50",
+     "Data do último envio": "11/12/2026 10:37",
      "Líder(es) do grupo": "Mayara Andresa Pires da Silva; Ana Cecilia de Barros Gomes",
      "Área predominante": "Ciências Sociais Aplicadas; Administração",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -142147,7 +143100,7 @@
        {
         "valores": [
          "Diversidade, Direitos e Gestão Pública",
-         "3",
+         "2",
          "5",
          ""
         ]
@@ -142309,14 +143262,6 @@
        },
        {
         "valores": [
-         "Mariana Beatriz Nunes Silva",
-         "Graduação",
-         "14/07/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Nathália Rayanne Rodrigues Simão",
          "Graduação",
          "29/07/2026",
@@ -142386,6 +143331,13 @@
         "valores": [
          "Janayza Cristiane De Almeida",
          "De 14/07/2025 a 10/09/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Mariana Beatriz Nunes Silva",
+         "De 14/07/2025 a 11/12/2026",
          ""
         ]
        },
@@ -142468,10 +143420,10 @@
         "valores": [
          "Graduação",
          "0",
-         "8",
+         "7",
          "0",
          "0",
-         "8"
+         "7"
         ]
        },
        {
@@ -143192,9 +144144,9 @@
    {
     "secao": "Identificação",
     "campos": {
-     "Situação do grupo": "Certificado",
+     "Situação do grupo": "Em preenchimento",
      "Ano de formação": "2016",
-     "Data da Situação": "10/10/2016 17:14",
+     "Data da Situação": "01/12/2026 11:55",
      "Data do último envio": "10/12/2025 15:16",
      "Líder(es) do grupo": "Fernando Augusto de Lima Oliveira; Marcus Garcia De Sene",
      "Área predominante": "Lingüística, Letras e Artes; Lingüística",
@@ -143254,7 +144206,7 @@
        {
         "valores": [
          "Abordagens sociolinguísticas",
-         "16",
+         "18",
          "10",
          ""
         ]
@@ -143262,7 +144214,7 @@
        {
         "valores": [
          "Metodologias de Ensino de Língua Portuguesa com foco em jogos pedagógicos e atividades lúdicas",
-         "2",
+         "5",
          "1",
          ""
         ]
@@ -143270,7 +144222,7 @@
        {
         "valores": [
          "Teorias linguísticas e ensino de língua portuguesa",
-         "3",
+         "4",
          "3",
          ""
         ]
@@ -143384,6 +144336,22 @@
       "linhas": [
        {
         "valores": [
+         "Alessandra dos Santos Laurindo",
+         "Mestrado",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ancelma Colatino Canuto da Silva Cavalcante",
+         "Mestrado",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Andreza Lopes Amorim",
          "Graduação",
          "15/11/2023",
@@ -143435,6 +144403,22 @@
          "Ítala Lisandra de Oliveira Lima",
          "Mestrado",
          "30/10/2018",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Juliana Lopes da Silva",
+         "Mestrado Profissional",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Kamilla Regina Rodrigues de Moraes Ramos",
+         "Especialização",
+         "01/12/2026",
          ""
         ]
        },
@@ -143528,9 +144512,25 @@
        },
        {
         "valores": [
+         "Sandreane Rodrigues dos Santos",
+         "Especialização",
+         "01/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Sara Larissa Carvalho Eloi",
          "Mestrado",
          "26/03/2017",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Wanessa Suellen Curvêlo de Souza",
+         "Mestrado Profissional",
+         "01/12/2026",
          ""
         ]
        },
@@ -143563,7 +144563,7 @@
        {
         "valores": [
          "Maria Augusta Nascimento de Moura",
-         "Graduação",
+         "Especialização",
          "15/11/2023",
          ""
         ]
@@ -143802,20 +144802,20 @@
         "valores": [
          "Mestrado",
          "0",
-         "3",
+         "5",
          "0",
          "0",
-         "3"
+         "5"
         ]
        },
        {
         "valores": [
          "Mestrado Profissional",
          "0",
-         "3",
+         "5",
          "0",
          "0",
-         "3"
+         "5"
         ]
        },
        {
@@ -143823,9 +144823,9 @@
          "Especialização",
          "0",
          "1",
+         "1",
          "0",
-         "0",
-         "1"
+         "2"
         ]
        },
        {
@@ -143833,9 +144833,9 @@
          "Graduação",
          "0",
          "5",
-         "1",
          "0",
-         "6"
+         "0",
+         "5"
         ]
        },
        {
@@ -143852,37 +144852,16 @@
         "valores": [
          "Outros",
          "0",
-         "8",
+         "10",
          "0",
          "0",
-         "8"
+         "10"
         ]
        }
       ]
      }
     ],
     "texto": ""
-   },
-   {
-    "secao": "Equipamentos e Softwares Relevantes",
-    "campos": {},
-    "tabelas": [
-     {
-      "cabecalho": [
-       "Equipamentos",
-       "Ações"
-      ],
-      "linhas": []
-     },
-     {
-      "cabecalho": [
-       "Softwares",
-       "Ações"
-      ],
-      "linhas": []
-     }
-    ],
-    "texto": "O grupo de pesquisa possui equipamentos de P&D próprios e que não fazem parte de laboratório/infraestrutura de pesquisa da instituição, com valor superior a R$100 mil? Não O grupo de pesquisa possui softwares utilizados nas atividades de P&D? Não"
    }
   ],
   "id": "1500153092916796",
@@ -151161,16 +152140,6 @@
        },
        {
         "valores": [
-         "Especialização",
-         "0",
-         "1",
-         "0",
-         "0",
-         "1"
-        ]
-       },
-       {
-        "valores": [
          "Graduação",
          "0",
          "6",
@@ -151183,10 +152152,10 @@
         "valores": [
          "Outros",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
+         "3"
         ]
        }
       ]
@@ -151229,7 +152198,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2025",
      "Data da Situação": "31/03/2026 09:13",
-     "Data do último envio": "31/08/2026 15:37",
+     "Data do último envio": "09/12/2026 09:55",
      "Líder(es) do grupo": "Bárbara Bernardo Rinaldo da Silva Figueirêdo; Paulo André Freire Magalhães",
      "Área predominante": "Ciências da Saúde; Fisioterapia e Terapia Ocupacional",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -151288,7 +152257,7 @@
        {
         "valores": [
          "Avaliação, repercussões e intervenção fisioterapêutica respiratória em indivíduos com doenças raras e complexas",
-         "7",
+         "6",
          "5",
          ""
         ]
@@ -151296,7 +152265,7 @@
        {
         "valores": [
          "Inovação, Tecnologias Assistivas e Popularização da Ciência em Saúde Respiratória (InovAR)",
-         "12",
+         "10",
          "2",
          ""
         ]
@@ -151304,7 +152273,7 @@
        {
         "valores": [
          "RETRAQ: Avaliação, intervenção e promoção da saúde respiratória em pessoas traqueostomizadas.",
-         "4",
+         "3",
          "2",
          ""
         ]
@@ -151410,25 +152379,9 @@
        },
        {
         "valores": [
-         "Ingrid Kelly Silva de Macedo",
-         "Doutorado",
-         "20/03/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Letícia de Souza Silva",
          "Graduação",
          "13/03/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Letícia Freire Pereira",
-         "Graduação",
-         "06/07/2026",
          ""
         ]
        },
@@ -151461,14 +152414,6 @@
          "Miréia Ribeiro Rodrigues",
          "Graduação",
          "27/02/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Paloma Kaylane Souza Pereira",
-         "Graduação",
-         "09/07/2026",
          ""
         ]
        },
@@ -151513,14 +152458,6 @@
          "31/08/2026",
          ""
         ]
-       },
-       {
-        "valores": [
-         "Uelington dos Santos Silva",
-         "Graduação",
-         "31/08/2026",
-         ""
-        ]
        }
       ]
      },
@@ -151557,8 +152494,22 @@
        },
        {
         "valores": [
+         "Ingrid Kelly Silva de Macedo",
+         "De 20/03/2026 a 09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Lara Emanuelly Silva Araújo Matos",
          "De 27/02/2026 a 29/07/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Letícia Freire Pereira",
+         "De 06/07/2026 a 09/12/2026",
          ""
         ]
        },
@@ -151573,6 +152524,13 @@
         "valores": [
          "Maria Cecília Carlos dos Santos",
          "De 27/02/2026 a 29/07/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Paloma Kaylane Souza Pereira",
+         "De 09/07/2026 a 09/12/2026",
          ""
         ]
        }
@@ -151628,10 +152586,10 @@
         "valores": [
          "Doutorado",
          "3",
-         "1",
          "0",
          "0",
-         "4"
+         "0",
+         "3"
         ]
        },
        {
@@ -151658,10 +152616,10 @@
         "valores": [
          "Graduação",
          "0",
-         "9",
-         "2",
+         "7",
+         "1",
          "0",
-         "11"
+         "8"
         ]
        }
       ]
@@ -153912,20 +154870,20 @@
         "valores": [
          "Graduação",
          "0",
-         "22",
+         "21",
          "1",
          "0",
-         "23"
+         "22"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "12",
+         "13",
          "0",
          "0",
-         "12"
+         "13"
         ]
        }
       ]
@@ -159550,7 +160508,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2023",
      "Data da Situação": "15/09/2023 13:37",
-     "Data do último envio": "15/10/2026 00:48",
+     "Data do último envio": "11/12/2026 21:21",
      "Líder(es) do grupo": "Maria Luciana de Almeida",
      "Área predominante": "Ciências Sociais Aplicadas; Administração",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -159796,7 +160754,15 @@
        "Período de participação no grupo",
        "Ações"
       ],
-      "linhas": []
+      "linhas": [
+       {
+        "valores": [
+         "Erica Fernanda Olimpio da Silva",
+         "De 21/08/2023 a 25/08/2023",
+         ""
+        ]
+       }
+      ]
      }
     ],
     "texto": "Egressos"
@@ -160194,9 +161160,9 @@
    {
     "secao": "Identificação",
     "campos": {
-     "Situação do grupo": "Certificado",
+     "Situação do grupo": "Em preenchimento",
      "Ano de formação": "2024",
-     "Data da Situação": "12/07/2024 10:35",
+     "Data da Situação": "04/12/2026 13:25",
      "Data do último envio": "13/10/2026 15:20",
      "Líder(es) do grupo": "Mirella de Lucena Mota; Maricelly Costa Santos",
      "Área predominante": "Ciências Sociais Aplicadas; Serviço Social",
@@ -160275,7 +161241,7 @@
         "valores": [
          "Relações de gênero, Direitos Humanos e Saúde Mental",
          "3",
-         "9",
+         "8",
          ""
         ]
        },
@@ -160307,7 +161273,7 @@
        {
         "valores": [
          "Ana Beatriz Araújo Lima",
-         "Ensino Médio (2o grau)",
+         "Graduação",
          "19/06/2024",
          ""
         ]
@@ -160831,21 +161797,21 @@
        {
         "valores": [
          "Graduação",
-         "1",
+         "2",
          "16",
          "0",
          "0",
-         "17"
+         "18"
         ]
        },
        {
         "valores": [
          "Ensino Médio (2o grau)",
-         "2",
+         "1",
          "0",
          "0",
          "0",
-         "2"
+         "1"
         ]
        },
        {
@@ -162001,10 +162967,20 @@
         "valores": [
          "Graduação",
          "0",
-         "2",
+         "1",
          "0",
          "0",
-         "2"
+         "1"
+        ]
+       },
+       {
+        "valores": [
+         "Outros",
+         "0",
+         "1",
+         "0",
+         "0",
+         "1"
         ]
        }
       ]
@@ -164976,13 +165952,13 @@
        },
        {
         "valores": [
-         "SPSS for Windows",
+         "Flow Mediated Dilation (FMD) Studio",
          ""
         ]
        },
        {
         "valores": [
-         "Flow Mediated Dilation (FMD) Studio",
+         "SPSS for Windows",
          ""
         ]
        },
@@ -168833,10 +169809,10 @@
         "valores": [
          "Mestrado Profissional",
          "0",
-         "6",
+         "5",
          "0",
          "0",
-         "6"
+         "5"
         ]
        },
        {
@@ -168847,6 +169823,16 @@
          "0",
          "0",
          "10"
+        ]
+       },
+       {
+        "valores": [
+         "Outros",
+         "0",
+         "1",
+         "0",
+         "0",
+         "1"
         ]
        }
       ]
@@ -171609,20 +172595,20 @@
         "valores": [
          "Graduação",
          "0",
-         "10",
+         "9",
          "0",
          "0",
-         "10"
+         "9"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "4",
+         "5",
          "0",
          "0",
-         "4"
+         "5"
         ]
        }
       ]
@@ -183345,7 +184331,7 @@
        {
         "valores": [
          "Thaís Roberta da Silva",
-         "Graduação",
+         "Doutorado",
          "31/01/2023",
          ""
         ]
@@ -183631,10 +184617,10 @@
         "valores": [
          "Doutorado",
          "6",
-         "3",
+         "4",
          "1",
          "0",
-         "10"
+         "11"
         ]
        },
        {
@@ -183661,10 +184647,10 @@
         "valores": [
          "Outros",
          "0",
-         "5",
+         "4",
          "0",
          "0",
-         "5"
+         "4"
         ]
        }
       ]
@@ -183707,7 +184693,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2004",
      "Data da Situação": "11/02/2014 02:49",
-     "Data do último envio": "14/10/2026 14:33",
+     "Data do último envio": "11/12/2026 15:12",
      "Líder(es) do grupo": "Rita de Cássia Moura do Nascimento",
      "Área predominante": "Ciências Biológicas; Biofísica",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -184944,7 +185930,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2008",
      "Data da Situação": "31/07/2013 23:10",
-     "Data do último envio": "25/11/2025 11:15",
+     "Data do último envio": "25/11/2026 00:12",
      "Líder(es) do grupo": "Mucio Luiz Banja Fernandes; Andrea Karla Pereira da Silva",
      "Área predominante": "Ciências Biológicas; Ecologia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -186547,20 +187533,20 @@
         "valores": [
          "Graduação",
          "0",
-         "3",
+         "2",
          "0",
          "0",
-         "3"
+         "2"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
+         "3"
         ]
        }
       ]
@@ -188254,7 +189240,7 @@
        {
         "valores": [
          "Rafaela Correia de Lima Albuquerque",
-         "Mestrado Profissional",
+         "Doutorado",
          "24/09/2025",
          ""
         ]
@@ -188613,10 +189599,10 @@
         "valores": [
          "Doutorado",
          "5",
-         "7",
+         "8",
          "1",
          "0",
-         "13"
+         "14"
         ]
        },
        {
@@ -188653,10 +189639,10 @@
         "valores": [
          "Outros",
          "0",
-         "12",
+         "11",
          "0",
          "0",
-         "12"
+         "11"
         ]
        }
       ]
@@ -188699,7 +189685,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2018",
      "Data da Situação": "28/08/2018 10:22",
-     "Data do último envio": "05/05/2026 08:59",
+     "Data do último envio": "25/11/2026 19:25",
      "Líder(es) do grupo": "Andréa Bandeira Silva de Farias; Renan Cabral da Silva",
      "Área predominante": "Ciências Humanas; Sociologia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -188758,7 +189744,7 @@
        {
         "valores": [
          "Gênero, Feminismos, Artes e Mídias, Educação",
-         "8",
+         "7",
          "1",
          ""
         ]
@@ -188766,7 +189752,7 @@
        {
         "valores": [
          "Gênero, Saúde mental, Transtornos Mentais, Adolescência",
-         "1",
+         "0",
          "2",
          ""
         ]
@@ -188864,14 +189850,6 @@
       "linhas": [
        {
         "valores": [
-         "Branda de Sá Leal Batista",
-         "Graduação",
-         "16/10/2019",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Charlene Leite de Souza",
          "Graduação",
          "02/05/2024",
@@ -188889,7 +189867,7 @@
        {
         "valores": [
          "Gabriel Freire de Barros Vieira",
-         "Graduação",
+         "Especialização",
          "18/06/2019",
          ""
         ]
@@ -188912,17 +189890,17 @@
        },
        {
         "valores": [
-         "Karen Beatriz Oliveira de Abreu",
-         "Especialização",
-         "08/05/2024",
+         "Lara Feijó de Paiva Fragoso",
+         "Graduação",
+         "09/11/2025",
          ""
         ]
        },
        {
         "valores": [
-         "Lara Feijó de Paiva Fragoso",
+         "Maria Luiza Honório de Melo",
          "Graduação",
-         "09/11/2025",
+         "25/11/2026",
          ""
         ]
        },
@@ -189022,6 +190000,13 @@
        },
        {
         "valores": [
+         "Branda de Sá Leal Batista",
+         "De 16/10/2019 a 25/11/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Clarice de Melo Andrade",
          "De 29/11/2023 a 08/05/2024",
          ""
@@ -189066,6 +190051,13 @@
         "valores": [
          "Innarah Ianael De Souza Meneses Bezerra",
          "De 16/10/2018 a 29/11/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Karen Beatriz Oliveira de Abreu",
+         "De 08/05/2024 a 25/11/2026",
          ""
         ]
        },
@@ -189188,6 +190180,16 @@
        },
        {
         "valores": [
+         "Especialização",
+         "0",
+         "1",
+         "0",
+         "0",
+         "1"
+        ]
+       },
+       {
+        "valores": [
          "Graduação",
          "0",
          "7",
@@ -189200,10 +190202,10 @@
         "valores": [
          "Outros",
          "0",
-         "3",
+         "1",
          "0",
          "0",
-         "3"
+         "1"
         ]
        }
       ]
@@ -190772,20 +191774,20 @@
         "valores": [
          "Graduação",
          "0",
-         "15",
+         "14",
          "0",
          "0",
-         "15"
+         "14"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "15",
+         "16",
          "0",
          "0",
-         "15"
+         "16"
         ]
        }
       ]
@@ -193870,10 +194872,10 @@
         "valores": [
          "Doutorado",
          "10",
-         "3",
+         "2",
          "1",
          "0",
-         "14"
+         "13"
         ]
        },
        {
@@ -193920,10 +194922,10 @@
         "valores": [
          "Outros",
          "0",
-         "16",
+         "17",
          "0",
          "0",
-         "16"
+         "17"
         ]
        }
       ]
@@ -195346,10 +196348,10 @@
         "valores": [
          "Mestrado",
          "0",
-         "2",
+         "1",
          "0",
          "0",
-         "2"
+         "1"
         ]
        },
        {
@@ -195366,10 +196368,10 @@
         "valores": [
          "Outros",
          "0",
-         "4",
+         "5",
          "0",
          "0",
-         "4"
+         "5"
         ]
        }
       ]
@@ -196427,7 +197429,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2006",
      "Data da Situação": "14/06/2013 22:19",
-     "Data do último envio": "24/03/2026 14:22",
+     "Data do último envio": "12/12/2026 19:13",
      "Líder(es) do grupo": "Evelyne Pessoa Soriano; Marcus Vitor Diniz de Carvalho",
      "Área predominante": "Ciências da Saúde; Medicina",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -196495,22 +197497,22 @@
         "valores": [
          "Doenças Osteomusculares Crônico-Degenerativas",
          "6",
-         "5",
+         "4",
          ""
         ]
        },
        {
         "valores": [
          "Epidemiologia de patologias endêmicas e crônico-degenerativas",
-         "2",
-         "2",
+         "1",
+         "1",
          ""
         ]
        },
        {
         "valores": [
          "Estudo dos Traumatismos",
-         "5",
+         "4",
          "5",
          ""
         ]
@@ -196527,7 +197529,7 @@
         "valores": [
          "Interface entre o SUS e as patologias endêmicas e crônico-degenerativas no Brasil",
          "1",
-         "2",
+         "1",
          ""
         ]
        }
@@ -196582,14 +197584,6 @@
        },
        {
         "valores": [
-         "Arnaldo de França Caldas Junior",
-         "Doutorado",
-         "27/03/2016",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Carolina Peixoto Magalhães",
          "Doutorado",
          "12/11/2025",
@@ -196617,14 +197611,6 @@
          "Laíse Nascimento Correia Lima",
          "Doutorado",
          "24/03/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Luiz Gutenberg Toledo de Miranda Coelho Junior",
-         "Doutorado",
-         "27/03/2016",
          ""
         ]
        },
@@ -196688,14 +197674,6 @@
        },
        {
         "valores": [
-         "Flávio Rodrigo Araújo Fabres",
-         "Doutorado",
-         "27/03/2016",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Gabriel Caio Dias de Oliveira",
          "Graduação",
          "24/03/2026",
@@ -196715,14 +197693,6 @@
          "Jonathan França da Silva Cavalcanti",
          "Doutorado",
          "12/09/2024",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Maria Cecília Freire de Melo",
-         "Doutorado",
-         "13/09/2024",
          ""
         ]
        },
@@ -196779,14 +197749,6 @@
          "Thalita Vitória Santos de Melo",
          "Graduação",
          "24/03/2026",
-         ""
-        ]
-       },
-       {
-        "valores": [
-         "Thuanny Silva de Macêdo",
-         "Doutorado",
-         "13/09/2024",
          ""
         ]
        },
@@ -196866,6 +197828,13 @@
        },
        {
         "valores": [
+         "Luiz Gutenberg Toledo de Miranda Coelho Junior",
+         "De 27/03/2016 a 12/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Marcos Aurélio Vasconcelos Lima Junior",
          "De Não informada a 28/02/2023",
          ""
@@ -196917,6 +197886,13 @@
        },
        {
         "valores": [
+         "Flávio Rodrigo Araújo Fabres",
+         "De 27/03/2016 a 12/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Gledsângela Ribeiro Carneiro",
          "De Não informada a 30/10/2023",
          ""
@@ -196945,6 +197921,13 @@
        },
        {
         "valores": [
+         "Maria Cecília Freire de Melo",
+         "De 13/09/2024 a 12/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Nathália Gomes Buarque Rodrigues",
          "De 28/02/2023 a 30/10/2023",
          ""
@@ -196954,6 +197937,13 @@
         "valores": [
          "Sarah Liz Medeiros Rendeiro",
          "De 11/03/2021 a 30/10/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Thuanny Silva de Macêdo",
+         "De 13/09/2024 a 12/12/2026",
          ""
         ]
        }
@@ -197033,11 +198023,11 @@
        {
         "valores": [
          "Doutorado",
-         "13",
-         "4",
+         "11",
+         "3",
          "0",
          "1",
-         "18"
+         "15"
         ]
        },
        {
@@ -197064,10 +198054,10 @@
         "valores": [
          "Outros",
          "0",
-         "10",
+         "8",
          "0",
          "0",
-         "10"
+         "8"
         ]
        }
       ]
@@ -197110,7 +198100,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2005",
      "Data da Situação": "10/06/2013 21:47",
-     "Data do último envio": "03/09/2026 12:50",
+     "Data do último envio": "10/12/2026 10:55",
      "Líder(es) do grupo": "Mônica Maria de Albuquerque Pontes; Verônica Maria de Sá Rodrigues",
      "Área predominante": "Ciências da Saúde; Odontologia",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -197154,8 +198144,16 @@
       "linhas": [
        {
         "valores": [
+         "Inteligencia Artificial na Odontologia",
+         "1",
+         "1",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "A prótese sobre implante",
-         "0",
+         "2",
          "1",
          ""
         ]
@@ -197178,8 +198176,16 @@
        },
        {
         "valores": [
+         "ATENÇÃO INTEGRAL À SAÚDE BUCAL: DIAGNÓSTICO, PREVENÇÃO E TERAPÊUTICA",
+         "1",
+         "1",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Cirurgia com implantes",
-         "0",
+         "1",
          "1",
          ""
         ]
@@ -197187,7 +198193,7 @@
        {
         "valores": [
          "Educação, planejamento e avaliação educacional em saúde",
-         "2",
+         "1",
          "1",
          ""
         ]
@@ -197195,7 +198201,7 @@
        {
         "valores": [
          "Efeitos adversos bucais associados ao uso de medicamentos",
-         "1",
+         "2",
          "1",
          ""
         ]
@@ -197203,7 +198209,7 @@
        {
         "valores": [
          "Epidemiologia, Prevenção, Diagnóstico e Tratamento das Alterações Dos Tecidos Dentários",
-         "3",
+         "9",
          "5",
          ""
         ]
@@ -197211,7 +198217,7 @@
        {
         "valores": [
          "Estudo da biocompatibilidade, biofuncionalidade e biomecânca de materiais utilizados em saúde",
-         "1",
+         "2",
          "1",
          ""
         ]
@@ -197219,7 +198225,7 @@
        {
         "valores": [
          "ESTUDO DAS TÉCNICAS OPERATÓRIAS E TERAPÊUTICAS EM ODONTOLOGIA",
-         "1",
+         "5",
          "2",
          ""
         ]
@@ -197235,7 +198241,7 @@
        {
         "valores": [
          "ESTUDOS CLÍNICOS",
-         "2",
+         "1",
          "15",
          ""
         ]
@@ -197258,8 +198264,24 @@
        },
        {
         "valores": [
-         "PESQUISA DE CAMPO",
+         "Lasers em Odontologia",
          "2",
+         "1",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Nanotecnologia e materiais aplicados à Endodontia",
+         "4",
+         "1",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "PESQUISA DE CAMPO",
+         "1",
          "3",
          ""
         ]
@@ -197291,7 +198313,7 @@
        {
         "valores": [
          "Reabilitação oral",
-         "0",
+         "3",
          "3",
          ""
         ]
@@ -197299,7 +198321,7 @@
        {
         "valores": [
          "Saúde Periodontal",
-         "0",
+         "1",
          "1",
          ""
         ]
@@ -197315,7 +198337,7 @@
        {
         "valores": [
          "Uso Racional de medicamentos",
-         "2",
+         "3",
          "2",
          ""
         ]
@@ -197517,9 +198539,33 @@
        },
        {
         "valores": [
-         "Carla Cecília Lira Pereira de Castro",
-         "Especialização - Residência médica",
-         "07/04/2020",
+         "Anna Terra Rodrigues de Miranda Resende",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Arthur Guilherme Silva",
+         "Mestrado",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Clara Aquino de Freitas Zovka",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Daniele Pereira da Silva",
+         "Graduação",
+         "09/12/2026",
          ""
         ]
        },
@@ -197533,9 +198579,9 @@
        },
        {
         "valores": [
-         "Fábia Rayanne Oliveira e Silva",
+         "Emanoel Markis Gomes do Nascimento",
          "Graduação",
-         "09/05/2023",
+         "08/12/2026",
          ""
         ]
        },
@@ -197557,6 +198603,30 @@
        },
        {
         "valores": [
+         "Giovanna Falqueto Marinho",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Ingrid Cecília de Lima Araújo",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Jessica Christie Souza e Silva",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "João Henrique Santana da Silva",
          "Graduação",
          "03/09/2026",
@@ -197565,9 +198635,25 @@
        },
        {
         "valores": [
+         "Júlia Arôxa Ribeiro",
+         "Graduação",
+         "09/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Júlia Lins da Silva",
          "Graduação",
          "03/06/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Júlia Muniz do Amaral Galdino",
+         "Graduação",
+         "09/12/2026",
          ""
         ]
        },
@@ -197589,14 +198675,6 @@
        },
        {
         "valores": [
-         "Kataryne Maria dos Santos Silva",
-         "Mestrado",
-         "30/03/2025",
-         ""
-        ]
-       },
-       {
-        "valores": [
          "Kleiton Railson Silva de Oliveira",
          "Graduação",
          "29/03/2025",
@@ -197605,9 +198683,17 @@
        },
        {
         "valores": [
-         "Larissa Roberta Farias do Prado",
+         "Larissa Kelly dos Santos Albuquerque",
          "Graduação",
-         "11/12/2025",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Lyllian Gabryely Souza",
+         "Graduação",
+         "07/12/2026",
          ""
         ]
        },
@@ -197629,9 +198715,41 @@
        },
        {
         "valores": [
+         "Maria Luiza Chaves Pessoa",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Mariana Cecília de Oliveira Terêncio",
+         "Mestrado",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Mariana Feitosa Carneiro do Nascimento",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Mariana Rocha da Silva Moura",
          "Graduação",
          "03/09/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Marina Famula de Melo Oliveira",
+         "Graduação",
+         "08/12/2026",
          ""
         ]
        },
@@ -197661,6 +198779,14 @@
        },
        {
         "valores": [
+         "Milena Gabriely de Assis Silva",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Nadynne Eliza Maria de Lima Moura",
          "Graduação",
          "29/03/2025",
@@ -197669,9 +198795,25 @@
        },
        {
         "valores": [
-         "Pedro Henrique Pereira de Souza",
+         "Natasha Micaella Fernandes da Silva",
          "Graduação",
-         "08/05/2023",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Raquel Sterphanny Montalvão Cavalcanti",
+         "Graduação",
+         "08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Sheila Taysa Freitas Falcão",
+         "Graduação",
+         "08/12/2026",
          ""
         ]
        },
@@ -197680,6 +198822,14 @@
          "Sofia Campos de Figueiredo",
          "Graduação",
          "29/03/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Victor Hugo Rodriguez Moretti Neto",
+         "Graduação",
+         "09/12/2026",
          ""
         ]
        },
@@ -197696,6 +198846,14 @@
          "Victoria Costa Correia Fernandes",
          "Graduação",
          "11/12/2025",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Vinícius André de lima cruz",
+         "Graduação",
+         "08/12/2026",
          ""
         ]
        }
@@ -197912,6 +199070,13 @@
        },
        {
         "valores": [
+         "Carla Cecília Lira Pereira de Castro",
+         "De 07/04/2020 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Catarina Rangel Jacques de Almeida",
          "De 19/07/2023 a 29/03/2025",
          ""
@@ -197991,6 +199156,13 @@
         "valores": [
          "Fabiana Cristina Abrantes Oliveira",
          "De 08/04/2020 a 06/05/2023",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Fábia Rayanne Oliveira e Silva",
+         "De 09/05/2023 a 10/12/2026",
          ""
         ]
        },
@@ -198234,6 +199406,13 @@
        },
        {
         "valores": [
+         "Larissa Roberta Farias do Prado",
+         "De 11/12/2025 a 10/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Laryssa Alyce Carlos Virginio Barbosa",
          "De 07/11/2016 a 17/11/2017",
          ""
@@ -198325,6 +199504,13 @@
        },
        {
         "valores": [
+         "Maria Luiza Chaves Pessoa",
+         "De 07/12/2026 a 08/12/2026",
+         ""
+        ]
+       },
+       {
+        "valores": [
          "Mariana Beatriz Lima de Albuquerque",
          "De 08/05/2023 a 16/05/2024",
          ""
@@ -198411,6 +199597,13 @@
         "valores": [
          "Paulo Rafael de Oliveira Ramos",
          "De Não informada a 29/10/2016",
+         ""
+        ]
+       },
+       {
+        "valores": [
+         "Pedro Henrique Pereira de Souza",
+         "De 08/05/2023 a 09/12/2026",
          ""
         ]
        },
@@ -198679,40 +199872,30 @@
         "valores": [
          "Mestrado",
          "0",
-         "2",
+         "3",
          "0",
          "0",
-         "2"
-        ]
-       },
-       {
-        "valores": [
-         "Especialização - Residência médica",
-         "0",
-         "1",
-         "0",
-         "0",
-         "1"
+         "3"
         ]
        },
        {
         "valores": [
          "Graduação",
          "0",
-         "19",
+         "33",
          "0",
          "0",
-         "19"
+         "33"
         ]
        },
        {
         "valores": [
          "Outros",
          "0",
-         "4",
+         "7",
          "0",
          "0",
-         "4"
+         "7"
         ]
        }
       ]
@@ -200898,10 +202081,10 @@
         "valores": [
          "Mestrado",
          "0",
-         "4",
+         "3",
          "2",
          "0",
-         "6"
+         "5"
         ]
        },
        {
@@ -200932,6 +202115,16 @@
          "0",
          "0",
          "11"
+        ]
+       },
+       {
+        "valores": [
+         "Outros",
+         "0",
+         "1",
+         "0",
+         "0",
+         "1"
         ]
        }
       ]
@@ -206492,10 +207685,10 @@
         "valores": [
          "Mestrado Profissional",
          "1",
-         "3",
+         "2",
          "0",
          "0",
-         "4"
+         "3"
         ]
        },
        {
@@ -206512,10 +207705,10 @@
         "valores": [
          "Outros",
          "0",
-         "6",
+         "7",
          "0",
          "0",
-         "6"
+         "7"
         ]
        }
       ]
@@ -209102,7 +210295,7 @@
        {
         "valores": [
          "Jair Henrique dos Passos Velozo",
-         "Graduação",
+         "Mestrado",
          "11/11/2025",
          ""
         ]
@@ -210088,10 +211281,10 @@
         "valores": [
          "Mestrado",
          "0",
-         "10",
+         "11",
          "1",
          "0",
-         "11"
+         "12"
         ]
        },
        {
@@ -210118,10 +211311,10 @@
         "valores": [
          "Outros",
          "0",
-         "62",
+         "61",
          "0",
          "0",
-         "62"
+         "61"
         ]
        }
       ]
@@ -210178,7 +211371,7 @@
      "Situação do grupo": "Certificado",
      "Ano de formação": "2025",
      "Data da Situação": "05/09/2025 08:57",
-     "Data do último envio": "10/12/2025 10:50",
+     "Data do último envio": "10/12/2026 00:14",
      "Líder(es) do grupo": "Bruno Manoel Viana de Araujo; Oton de Albuquerque Vasconcelos Filho",
      "Área predominante": "Ciências Sociais Aplicadas; Direito",
      "Instituição do grupo": "Universidade de Pernambuco - UPE",
@@ -210238,7 +211431,7 @@
         "valores": [
          "Direito, Regulação e Inteligência Artificial",
          "2",
-         "1",
+         "2",
          ""
         ]
        },
@@ -210254,7 +211447,7 @@
         "valores": [
          "Inteligência Artificial e Transformações Sociais",
          "1",
-         "1",
+         "2",
          ""
         ]
        }

@@ -1,0 +1,730 @@
+{
+ "novos": [
+  {
+   "id": "8051242048851347",
+   "nome": "Grupo de Pesquisa em Química Aplicada",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8051242048851347"
+  }
+ ],
+ "removidos": [],
+ "alterados": [
+  {
+   "id": "4922670880617141",
+   "nome": "Estudos sobre Representações, Alteridades e Subjetividades (ERAS)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4922670880617141",
+   "secoes": [
+    "Identificação",
+    "Repercussões"
+   ]
+  },
+  {
+   "id": "8327507853578521",
+   "nome": "Aplicação das Tecnologias da Informação e Comunicação em Educação - APLIC",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8327507853578521",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "2396993083396215",
+   "nome": "AQUAPOLI - Água nas cidades",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2396993083396215",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "8749245526164494",
+   "nome": "ARGILEA - Antropologia, Religiosidade, Gênero, Interculturalidade, Linguagens e Educação.",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8749245526164494",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "4283089355109834",
+   "nome": "CECOMat - Compósitos Cimentícios Nanoestruturados, Cerâmica Avançada e Processos Híbridos",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4283089355109834",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "4263419100511357",
+   "nome": "Ciências Forenses (Medicina e Odontologia Legal e do Trabalho / Direito Penal, Civil, Constitucional, do Trabalho e Biodireito)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4263419100511357",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "0710975713901770",
+   "nome": "Desenvolvimento do Espaço, Território e Região - GPDeTER",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0710975713901770",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "8601349387287062",
+   "nome": "Direito do Trabalho e os Dilemas da Sociedade Contemporânea - DITRA",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8601349387287062",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "9270568628577620",
+   "nome": "Doenças Endócrino-Metabólicas",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9270568628577620",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "3320420673641737",
+   "nome": "Ecologia, Educação Ambiental e Comunicação da Ciência",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3320420673641737",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "9179298268902552",
+   "nome": "Educação Médica: revisão sistemática do processo de formação médica na Faculdade de Ciências Médicas da Universidade de Pernambuco",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9179298268902552",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "5893728509750857",
+   "nome": "Educação, Meio Ambiente e Saúde",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5893728509750857",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "5745849382526552",
+   "nome": "ENTREPÓLIS - Grupo de Pesquisa em Políticas Educacionais e Micropolíticas Escolares",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5745849382526552",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "9298956533745283",
+   "nome": "ESTUDOS DA BIOTA MARINHA DA UPE",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9298956533745283",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "4379105113547833",
+   "nome": "GEDEC - Grupo de Pesquisa em Estratégia, Desempenho e Consumo",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4379105113547833",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "3762537189752047",
+   "nome": "GERISS - Grupo de Estudos sobre Redes Integradas de Serviços de Saúde",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3762537189752047",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "5533698331553395",
+   "nome": "Grupo de Ensino, Pesquisa, Estudos e Assistência em Psiquiatria",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5533698331553395",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "8627902709949185",
+   "nome": "Grupo de Estudo em Estomatologia e Patologia Oral",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8627902709949185",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "2810488449110161",
+   "nome": "Grupo de Estudos dos Fascismos e Autoritarismos",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2810488449110161",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "2616792243734932",
+   "nome": "Grupo de Estudos e Pesquisa em Inovação e Empreendedorismo na assistência à saúde - INOVES",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2616792243734932",
+   "secoes": [
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "4392834718400687",
+   "nome": "Grupo de Estudos e Pesquisas em Análise do Discurso da Universidade de Pernambuco",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4392834718400687",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "0784006035000744",
+   "nome": "Grupo de Estudos e Pesquisas em Doenças Infecciosas e Negligenciadas - GEPDIN",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0784006035000744",
+   "secoes": [
+    "Equipamentos e Softwares Relevantes",
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "6952065060425992",
+   "nome": "Grupo de estudos e pesquisas em teorias e práticas do processo de cuidar (GEPCuidar)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/6952065060425992",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "6019151105136832",
+   "nome": "Grupo de Estudos e Pesquisas Enfermagem na Promoção à Saúde de Populações Vulneráveis - (GEPEV)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/6019151105136832",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "0050517119509980",
+   "nome": "Grupo de estudos em estomaterapia",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0050517119509980",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "9736136870859200",
+   "nome": "Grupo de Estudos em Infraestrutura Produtiva e Logística para o Desenvolvimento Local Sustentável",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9736136870859200",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "5157630700631826",
+   "nome": "Grupo de Estudos sobre Saúde Mental do Idoso (GESMI)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5157630700631826",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "6641645283012598",
+   "nome": "GRUPO DE PESQUISA EM SAÚDE, EDUCAÇÃO, CULTURA, AMBIENTE E SOCIEDADE (SECAS/UPE)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/6641645283012598",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "1033621624004141",
+   "nome": "Grupo de Pesquisa Culturas Agrícolas e Caatinga no Submédio São Francisco/ UPE Campus Petrolina",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1033621624004141",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "7909591690746930",
+   "nome": "Grupo de Pesquisa e Estudos em Didática da Matemática- GRUPEDIMA",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/7909591690746930",
+   "secoes": [
+    "Endereço / Contato",
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "5399468723063881",
+   "nome": "Grupo de Pesquisa e Extensão em Cuidados Clínicos, Enfermagem, Saúde Sexual e Reprodutiva- CLIESSER",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5399468723063881",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "3787083139161371",
+   "nome": "Grupo de Pesquisa em Biomateriais e Técnicas em Odontologia BIOMATEC",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3787083139161371",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "3659545035608506",
+   "nome": "Grupo de Pesquisa em Bioprospecção e Etnofarmacotoxicologia de macro e micromoléculas",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3659545035608506",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "2465354943841495",
+   "nome": "Grupo de Pesquisa em Cuidado Integral ao Recém-nascido, à Criança, ao Adolescente e à Família (CIRCA)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2465354943841495",
+   "secoes": [
+    "Endereço / Contato",
+    "Identificação",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "4958354180409518",
+   "nome": "Grupo de Pesquisa em Emoção, Cognição e Comportamento - GPECC-UPE",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4958354180409518",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "6645543154013070",
+   "nome": "Grupo de Pesquisa em Envelhecimento, Exercício Físico e Inovação",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/6645543154013070",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "3820485089689501",
+   "nome": "Grupo de Pesquisa em Esporte e Gestão - GEquip ESEF/UPE",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3820485089689501",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "9898725839468615",
+   "nome": "Grupo de Pesquisa em Estilos de Vida e Saúde",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9898725839468615",
+   "secoes": [
+    "Equipamentos e Softwares Relevantes",
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "9196507418908373",
+   "nome": "Grupo de Pesquisa em Etnobiologia, Ecologia e Conservação",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9196507418908373",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "0539804633067150",
+   "nome": "Grupo de Pesquisa em Genética, Bioinformática, Biotecnologia e Biodiversidade",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0539804633067150",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "2706145006211478",
+   "nome": "Grupo de Pesquisa em Gestão em Saúde e Atenção Integral em HIV/aids - REDE+",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2706145006211478",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "1799515696551520",
+   "nome": "Grupo de Pesquisa em Línguas e Literaturas na América Latina - LLITAL",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1799515696551520",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "5166555751775337",
+   "nome": "Grupo de Pesquisa em Morfologia, Patologia e Ciências Forenses - MORPHOS",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5166555751775337",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Instituições parceiras relatadas pelo grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "5301209309412526",
+   "nome": "Grupo de Pesquisa em Nanobiotecnologia e Inovações Terapêuticas (GP-NanoBiT)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5301209309412526",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "8549236409175005",
+   "nome": "Grupo de Pesquisa em Oncologia Celular - OncoCel",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8549236409175005",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "3640502479664989",
+   "nome": "Grupo de Pesquisa em Reabilitação e Desempenho Funcional",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3640502479664989",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "8869379739610141",
+   "nome": "Grupo de Pesquisa em Relações Étnico-Raciais, Linguagens e História da Educação (GERA)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8869379739610141",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "7223990359953271",
+   "nome": "Grupo de Pesquisa em Saúde Coletiva (GPESC-UPE)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/7223990359953271",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "6456088309566141",
+   "nome": "Grupo de Pesquisa em Saúde Pública e Epidemiologia - LESPE",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/6456088309566141",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "9963756790552788",
+   "nome": "Grupo de Pesquisa em Sistema Urogenital",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9963756790552788",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "0342268909871654",
+   "nome": "Grupo de Pesquisa em Territórios, Interseccionalidades, Ambiente e Saúde (TEIAS)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0342268909871654",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "2722604757888134",
+   "nome": "GRUPO DE PESQUISA EM TRABALHO, DIVERSIDADE E INTERSECCIONALIDADES NOS ESTUDOS ORGANIZACIONAIS - GPTEO",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2722604757888134",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "1500153092916796",
+   "nome": "Grupo de Pesquisa em Variação, Avaliação subjetiva, Ensino de Língua Portuguesa e Teorias Linguísticas (VAELP.TL)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1500153092916796",
+   "secoes": [
+    "Equipamentos e Softwares Relevantes",
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "1093934087185497",
+   "nome": "Grupo de Pesquisa Pluralismo Metodológico em Ciências Sociais - GPPMCS",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1093934087185497",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "1205108079633331",
+   "nome": "Grupo de Pesquisa RESPIRA: Inovação e Cuidado em Saúde Pneumofuncional",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1205108079633331",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "8049308575952997",
+   "nome": "Grupo de Pesquisa Saúde no Sertão do Moxotó",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/8049308575952997",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "3966750854395071",
+   "nome": "Grupo de Pesquisa sobre Logística e Tecnologias - ConecLog",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3966750854395071",
+   "secoes": [
+    "Identificação",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "9792944311753071",
+   "nome": "Grupo de Pesquisa sobre Relações de Exploração e Opressão de Gênero, Geração, Feminismos e Serviço Social - GPEXO",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9792944311753071",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "2724515375243091",
+   "nome": "Grupo de Pesquisa sobre Teorias e Práticas em Saúde, Doença e Cura",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2724515375243091",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "9465556332538705",
+   "nome": "Grupo de Pesquisas em Desempenho Humano (GPEDH)",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/9465556332538705",
+   "secoes": [
+    "Equipamentos e Softwares Relevantes"
+   ]
+  },
+  {
+   "id": "2581198139514797",
+   "nome": "Grupos de Estudos de Pesquisas em Finanças",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2581198139514797",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "2779858391628245",
+   "nome": "História das Religiões e Práticas Culturais",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2779858391628245",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "0699353874685438",
+   "nome": "Microbiologia Médica e Aplicada",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0699353874685438",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "2488730540910047",
+   "nome": "MODELAGEM BIOLÓGICA",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2488730540910047",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "1648013524968375",
+   "nome": "Monitoramento Ambiental em Áreas Costeiras",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1648013524968375",
+   "secoes": [
+    "Identificação"
+   ]
+  },
+  {
+   "id": "2607983328463225",
+   "nome": "Morfologia e Sistemática de Angiospermas com Ênfase à Flora do Semiárido",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2607983328463225",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "0207475995802419",
+   "nome": "Núcleo de Estudos e Pesquisas em Educação de Jovens e Adultos",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0207475995802419",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "1017298189845636",
+   "nome": "Núcleo de Pesquisa de Ciências Sociais - NUPECS",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1017298189845636",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "0959785596032785",
+   "nome": "NUNTEMPA - Núcleo de Estudos e Pesquisas em História das Relações de Gênero e do Tempo Presente.",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/0959785596032785",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "1774896288986656",
+   "nome": "Nutrição, Alimentos e Saúde - UPE Campus Petrolina",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1774896288986656",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "3238925057194590",
+   "nome": "Observatório dos Sertões",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3238925057194590",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "4196050544778204",
+   "nome": "Patologias Endêmicas e Crônico-Degenerativas do Brasil",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4196050544778204",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "4861152046859287",
+   "nome": "PESQUISA CLÍNICA FOP",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/4861152046859287",
+   "secoes": [
+    "Identificação",
+    "Indicadores de recursos humanos do grupo",
+    "Linhas de pesquisa",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "5145164795325209",
+   "nome": "Práticas e tecnologias para promoção e segurança na assistência - PROSEG",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/5145164795325209",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "3101008599455668",
+   "nome": "SODÉ-Grupo de Estudos e Pesquisas em Educação e Sociologia",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/3101008599455668",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo"
+   ]
+  },
+  {
+   "id": "2574955001201458",
+   "nome": "Tecnologia e Gestão da Construção de Edifícios - POLITECH",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/2574955001201458",
+   "secoes": [
+    "Indicadores de recursos humanos do grupo",
+    "Recursos humanos"
+   ]
+  },
+  {
+   "id": "7129665196422208",
+   "nome": "Tecnologia, inovação e inteligência artificial nas Ciências Sociais Aplicadas: perspectivas transdisciplinares",
+   "url": "http://dgp.cnpq.br/dgp/espelhogrupo/7129665196422208",
+   "secoes": [
+    "Identificação",
+    "Linhas de pesquisa"
+   ]
+  }
+ ],
+ "resumo": {
+  "novos": 1,
+  "removidos": 0,
+  "alterados": 77,
+  "total_atual": 263
+ }
+}
